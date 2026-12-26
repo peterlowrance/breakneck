@@ -1,0 +1,5013 @@
+{
+ "goose_honk": {
+  "group": "animals",
+  "what": "an angry goose honks",
+  "loop": false,
+  "seconds": 1.175,
+  "files": [
+   "goose_honk_1.ogg",
+   "goose_honk_2.ogg",
+   "goose_honk_3.ogg"
+  ]
+ },
+ "goose_hiss": {
+  "group": "animals",
+  "what": "a goose hisses",
+  "loop": false,
+  "seconds": 1.176,
+  "files": [
+   "goose_hiss_1.ogg",
+   "goose_hiss_2.ogg"
+  ]
+ },
+ "goose_wings": {
+  "group": "animals",
+  "what": "heavy wings beat on cloth",
+  "loop": false,
+  "seconds": 0.654,
+  "files": [
+   "goose_wings_1.ogg",
+   "goose_wings_2.ogg",
+   "goose_wings_3.ogg"
+  ]
+ },
+ "goat_bleat": {
+  "group": "animals",
+  "what": "a goat bleats",
+  "loop": false,
+  "seconds": 1.328,
+  "files": [
+   "goat_bleat_1.ogg",
+   "goat_bleat_2.ogg",
+   "goat_bleat_3.ogg"
+  ]
+ },
+ "goat_hooves": {
+  "group": "animals",
+  "what": "small hooves on stone or metal",
+  "loop": false,
+  "seconds": 0.535,
+  "files": [
+   "goat_hooves_1.ogg",
+   "goat_hooves_2.ogg",
+   "goat_hooves_3.ogg",
+   "goat_hooves_4.ogg"
+  ]
+ },
+ "goat_bell": {
+  "group": "animals",
+  "what": "a small bell on a collar",
+  "loop": false,
+  "seconds": 0.9,
+  "files": [
+   "goat_bell_1.ogg",
+   "goat_bell_2.ogg"
+  ]
+ },
+ "goat_chews": {
+  "group": "animals",
+  "what": "a goat eats something made of paper or leaves",
+  "loop": false,
+  "seconds": 1.137,
+  "files": [
+   "goat_chews_1.ogg",
+   "goat_chews_2.ogg"
+  ]
+ },
+ "raccoon_chitter": {
+  "group": "animals",
+  "what": "a raccoon chitters",
+  "loop": false,
+  "seconds": 0.95,
+  "files": [
+   "raccoon_chitter_1.ogg",
+   "raccoon_chitter_2.ogg",
+   "raccoon_chitter_3.ogg"
+  ]
+ },
+ "raccoon_growls": {
+  "group": "animals",
+  "what": "a raccoon growls",
+  "loop": false,
+  "seconds": 1.141,
+  "files": [
+   "raccoon_growls_1.ogg",
+   "raccoon_growls_2.ogg"
+  ]
+ },
+ "raccoon_rummages": {
+  "group": "animals",
+  "what": "somebody rummages in paper and a cardboard box",
+  "loop": false,
+  "seconds": 1.1,
+  "files": [
+   "raccoon_rummages_1.ogg",
+   "raccoon_rummages_2.ogg",
+   "raccoon_rummages_3.ogg"
+  ]
+ },
+ "cat_angry": {
+  "group": "animals",
+  "what": "a cat that is thrown",
+  "loop": false,
+  "seconds": 0.809,
+  "files": [
+   "cat_angry_1.ogg",
+   "cat_angry_2.ogg"
+  ]
+ },
+ "claws_metal": {
+  "group": "animals",
+  "what": "claws on the roof of a car",
+  "loop": false,
+  "seconds": 0.51,
+  "files": [
+   "claws_metal_1.ogg",
+   "claws_metal_2.ogg"
+  ]
+ },
+ "pigeons_eat": {
+  "group": "animals",
+  "what": "two hundred pigeons eat and coo",
+  "loop": true,
+  "seconds": 6,
+  "files": [
+   "pigeons_eat.ogg"
+  ]
+ },
+ "pigeons_rise": {
+  "group": "animals",
+  "what": "two hundred pigeons go up at once",
+  "loop": false,
+  "seconds": 3.477,
+  "files": [
+   "pigeons_rise_1.ogg",
+   "pigeons_rise_2.ogg"
+  ]
+ },
+ "gull_laughs": {
+  "group": "animals",
+  "what": "a gull laughs close by",
+  "loop": false,
+  "seconds": 2.052,
+  "files": [
+   "gull_laughs_1.ogg",
+   "gull_laughs_2.ogg",
+   "gull_laughs_3.ogg"
+  ]
+ },
+ "fish_slaps": {
+  "group": "animals",
+  "what": "a wet fish on stone",
+  "loop": false,
+  "seconds": 0.271,
+  "files": [
+   "fish_slaps_1.ogg",
+   "fish_slaps_2.ogg",
+   "fish_slaps_3.ogg"
+  ]
+ },
+ "crate_breaks": {
+  "group": "animals",
+  "what": "a wooden crate breaks open",
+  "loop": false,
+  "seconds": 0.88,
+  "files": [
+   "crate_breaks_1.ogg",
+   "crate_breaks_2.ogg"
+  ]
+ },
+ "bag_shakes": {
+  "group": "animals",
+  "what": "a big paper bag is shaken out",
+  "loop": false,
+  "seconds": 0.769,
+  "files": [
+   "bag_shakes_1.ogg",
+   "bag_shakes_2.ogg",
+   "bag_shakes_3.ogg"
+  ]
+ },
+ "bag_hits": {
+  "group": "animals",
+  "what": "somebody is hit with a paper bag",
+  "loop": false,
+  "seconds": 0.25,
+  "files": [
+   "bag_hits_1.ogg",
+   "bag_hits_2.ogg"
+  ]
+ },
+ "ice_tune": {
+  "group": "seat",
+  "what": "the tune of the ice cream truck, a music box out of a tin horn",
+  "loop": true,
+  "seconds": 12,
+  "files": [
+   "ice_tune.ogg"
+  ]
+ },
+ "ice_low": {
+  "group": "seat",
+  "what": "the same tune half a tone lower and a little slow",
+  "loop": true,
+  "seconds": 12.712,
+  "files": [
+   "ice_low.ogg"
+  ]
+ },
+ "ice_stuck": {
+  "group": "seat",
+  "what": "the tune hangs on three notes",
+  "loop": true,
+  "seconds": 1.63,
+  "files": [
+   "ice_stuck.wav"
+  ]
+ },
+ "ice_hatch": {
+  "group": "seat",
+  "what": "the flap of a hatch goes up and is hooked",
+  "loop": false,
+  "seconds": 0.62,
+  "files": [
+   "ice_hatch_1.ogg",
+   "ice_hatch_2.ogg"
+  ]
+ },
+ "ice_scoop": {
+  "group": "seat",
+  "what": "a scoop through hard ice cream",
+  "loop": false,
+  "seconds": 0.405,
+  "files": [
+   "ice_scoop_1.ogg",
+   "ice_scoop_2.ogg",
+   "ice_scoop_3.ogg"
+  ]
+ },
+ "chain_jerks": {
+  "group": "seat",
+  "what": "a chain is pulled tight and holds",
+  "loop": false,
+  "seconds": 1.12,
+  "files": [
+   "chain_jerks_1.ogg",
+   "chain_jerks_2.ogg"
+  ]
+ },
+ "car_chirp": {
+  "group": "seat",
+  "what": "a car says that it is open: two chirps",
+  "loop": false,
+  "seconds": 0.205,
+  "files": [
+   "car_chirp_1.ogg",
+   "car_chirp_2.ogg"
+  ]
+ },
+ "car_locked": {
+  "group": "seat",
+  "what": "somebody pulls at the handle of a locked car",
+  "loop": false,
+  "seconds": 0.289,
+  "files": [
+   "car_locked_1.ogg",
+   "car_locked_2.ogg",
+   "car_locked_3.ogg"
+  ]
+ },
+ "car_wont": {
+  "group": "seat",
+  "what": "an engine that will not catch",
+  "loop": false,
+  "seconds": 1.25,
+  "files": [
+   "car_wont_1.ogg",
+   "car_wont_2.ogg"
+  ]
+ },
+ "horn_held": {
+  "group": "seat",
+  "what": "a piece of a horn that somebody leans on",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "horn_held.ogg"
+  ]
+ },
+ "key_scratch": {
+  "group": "seat",
+  "what": "a key slides over the lock and the paint",
+  "loop": false,
+  "seconds": 0.29,
+  "files": [
+   "key_scratch_1.ogg",
+   "key_scratch_2.ogg",
+   "key_scratch_3.ogg"
+  ]
+ },
+ "key_jingles": {
+  "group": "seat",
+  "what": "keys on a ring",
+  "loop": false,
+  "seconds": 0.498,
+  "files": [
+   "key_jingles_1.ogg",
+   "key_jingles_2.ogg",
+   "key_jingles_3.ogg"
+  ]
+ },
+ "knock_door": {
+  "group": "seat",
+  "what": "knuckles on a front door, three times",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "knock_door_1.ogg",
+   "knock_door_2.ogg",
+   "knock_door_3.ogg"
+  ]
+ },
+ "thread_fire": {
+  "group": "threads",
+  "what": "launcher clicks and a thin line shoots out",
+  "loop": false,
+  "seconds": 0.175,
+  "files": [
+   "thread_fire_1.ogg",
+   "thread_fire_2.ogg",
+   "thread_fire_3.ogg",
+   "thread_fire_4.ogg"
+  ]
+ },
+ "thread_catch": {
+  "group": "threads",
+  "what": "line snaps tight on a wall",
+  "loop": false,
+  "seconds": 0.192,
+  "files": [
+   "thread_catch_1.ogg",
+   "thread_catch_2.ogg",
+   "thread_catch_3.ogg",
+   "thread_catch_4.ogg"
+  ]
+ },
+ "thread_miss": {
+  "group": "threads",
+  "what": "line shot into nothing and coming back",
+  "loop": false,
+  "seconds": 0.38,
+  "files": [
+   "thread_miss.ogg"
+  ]
+ },
+ "thread_release": {
+  "group": "threads",
+  "what": "line lets go with a light flick",
+  "loop": false,
+  "seconds": 0.174,
+  "files": [
+   "thread_release_1.ogg",
+   "thread_release_2.ogg",
+   "thread_release_3.ogg"
+  ]
+ },
+ "thread_release_good": {
+  "group": "threads",
+  "what": "line lets go at the perfect moment with a rush of air",
+  "loop": false,
+  "seconds": 0.549,
+  "files": [
+   "thread_release_good_1.ogg",
+   "thread_release_good_2.ogg"
+  ]
+ },
+ "thread_break": {
+  "group": "threads",
+  "what": "tight cable snaps with a crack",
+  "loop": false,
+  "seconds": 0.312,
+  "files": [
+   "thread_break_1.ogg",
+   "thread_break_2.ogg"
+  ]
+ },
+ "thread_hum": {
+  "group": "threads",
+  "what": "tight cable humming",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "thread_hum.ogg"
+  ]
+ },
+ "thread_strain": {
+  "group": "threads",
+  "what": "rope creaks under a heavy load",
+  "loop": false,
+  "seconds": 0.553,
+  "files": [
+   "thread_strain_1.ogg",
+   "thread_strain_2.ogg",
+   "thread_strain_3.ogg"
+  ]
+ },
+ "thread_stick": {
+  "group": "threads",
+  "what": "sticky thread slaps onto a wall",
+  "loop": false,
+  "seconds": 0.22,
+  "files": [
+   "thread_stick_1.ogg",
+   "thread_stick_2.ogg",
+   "thread_stick_3.ogg"
+  ]
+ },
+ "thread_wrap": {
+  "group": "threads",
+  "what": "thread winds quickly around somebody and pulls tight",
+  "loop": false,
+  "seconds": 0.503,
+  "files": [
+   "thread_wrap_1.ogg",
+   "thread_wrap_2.ogg",
+   "thread_wrap_3.ogg",
+   "thread_wrap_4.ogg"
+  ]
+ },
+ "thread_yank": {
+  "group": "threads",
+  "what": "line is yanked hard",
+  "loop": false,
+  "seconds": 0.31,
+  "files": [
+   "thread_yank_1.ogg",
+   "thread_yank_2.ogg"
+  ]
+ },
+ "thread_net": {
+  "group": "threads",
+  "what": "net bursts open and spreads",
+  "loop": false,
+  "seconds": 0.42,
+  "files": [
+   "thread_net_1.ogg",
+   "thread_net_2.ogg"
+  ]
+ },
+ "sling_draw": {
+  "group": "threads",
+  "what": "big rubber band stretches",
+  "loop": false,
+  "seconds": 0.939,
+  "files": [
+   "sling_draw.ogg"
+  ]
+ },
+ "sling_go": {
+  "group": "threads",
+  "what": "slingshot fires",
+  "loop": false,
+  "seconds": 0.744,
+  "files": [
+   "sling_go.ogg"
+  ]
+ },
+ "launcher_lock": {
+  "group": "threads",
+  "what": "metal bracers tighten and lock",
+  "loop": false,
+  "seconds": 1.196,
+  "files": [
+   "launcher_lock.ogg"
+  ]
+ },
+ "jackknife_drop": {
+  "group": "threads",
+  "what": "blade cuts down through the air",
+  "loop": false,
+  "seconds": 0.85,
+  "files": [
+   "jackknife_drop.ogg"
+  ]
+ },
+ "jackknife_burst": {
+  "group": "threads",
+  "what": "heavy landing and many lines shoot out at once",
+  "loop": false,
+  "seconds": 0.926,
+  "files": [
+   "jackknife_burst.ogg"
+  ]
+ },
+ "wind": {
+  "group": "move",
+  "what": "soft wind",
+  "loop": true,
+  "seconds": 9,
+  "files": [
+   "wind.ogg"
+  ]
+ },
+ "wind_fast": {
+  "group": "move",
+  "what": "loud wind rushing past at high speed",
+  "loop": true,
+  "seconds": 7,
+  "files": [
+   "wind_fast.ogg"
+  ]
+ },
+ "pass_by": {
+  "group": "move",
+  "what": "something big rushes past very close",
+  "loop": false,
+  "seconds": 0.55,
+  "files": [
+   "pass_by_1.ogg",
+   "pass_by_2.ogg",
+   "pass_by_3.ogg"
+  ]
+ },
+ "jump": {
+  "group": "move",
+  "what": "person jumps",
+  "loop": false,
+  "seconds": 0.23,
+  "files": [
+   "jump_1.ogg",
+   "jump_2.ogg"
+  ]
+ },
+ "leap": {
+  "group": "move",
+  "what": "big powerful jump",
+  "loop": false,
+  "seconds": 0.508,
+  "files": [
+   "leap_1.ogg",
+   "leap_2.ogg"
+  ]
+ },
+ "dash": {
+  "group": "move",
+  "what": "quick burst through the air",
+  "loop": false,
+  "seconds": 0.32,
+  "files": [
+   "dash_1.ogg",
+   "dash_2.ogg"
+  ]
+ },
+ "flip": {
+  "group": "move",
+  "what": "clothes flap in a somersault",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "flip_1.ogg",
+   "flip_2.ogg",
+   "flip_3.ogg"
+  ]
+ },
+ "dive": {
+  "group": "move",
+  "what": "falling fast head first",
+  "loop": false,
+  "seconds": 1.1,
+  "files": [
+   "dive.ogg"
+  ]
+ },
+ "scarf": {
+  "group": "move",
+  "what": "cloth flapping fast in the wind",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "scarf.ogg"
+  ]
+ },
+ "scarf_snap": {
+  "group": "move",
+  "what": "cloth cracks once in the wind",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "scarf_snap_1.ogg",
+   "scarf_snap_2.ogg",
+   "scarf_snap_3.ogg"
+  ]
+ },
+ "cloth_tug": {
+  "group": "move",
+  "what": "a hand grabs a jacket and pulls it",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "cloth_tug_1.ogg",
+   "cloth_tug_2.ogg",
+   "cloth_tug_3.ogg"
+  ]
+ },
+ "step_carpet": {
+  "group": "move",
+  "what": "walking on carpet",
+  "loop": false,
+  "seconds": 0.167,
+  "files": [
+   "step_carpet_1.ogg",
+   "step_carpet_2.ogg",
+   "step_carpet_3.ogg",
+   "step_carpet_4.ogg",
+   "step_carpet_5.ogg",
+   "step_carpet_6.ogg"
+  ]
+ },
+ "step_carpet_run": {
+  "group": "move",
+  "what": "running on carpet",
+  "loop": false,
+  "seconds": 0.123,
+  "files": [
+   "step_carpet_run_1.ogg",
+   "step_carpet_run_2.ogg",
+   "step_carpet_run_3.ogg",
+   "step_carpet_run_4.ogg",
+   "step_carpet_run_5.ogg",
+   "step_carpet_run_6.ogg"
+  ]
+ },
+ "step_carpet_land": {
+  "group": "move",
+  "what": "landing on carpet",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "step_carpet_land_1.ogg",
+   "step_carpet_land_2.ogg",
+   "step_carpet_land_3.ogg",
+   "step_carpet_land_4.ogg",
+   "step_carpet_land_5.ogg",
+   "step_carpet_land_6.ogg"
+  ]
+ },
+ "step_grass": {
+  "group": "move",
+  "what": "walking on grass",
+  "loop": false,
+  "seconds": 0.246,
+  "files": [
+   "step_grass_1.ogg",
+   "step_grass_2.ogg",
+   "step_grass_3.ogg",
+   "step_grass_4.ogg",
+   "step_grass_5.ogg",
+   "step_grass_6.ogg"
+  ]
+ },
+ "step_grass_run": {
+  "group": "move",
+  "what": "running on grass",
+  "loop": false,
+  "seconds": 0.243,
+  "files": [
+   "step_grass_run_1.ogg",
+   "step_grass_run_2.ogg",
+   "step_grass_run_3.ogg",
+   "step_grass_run_4.ogg",
+   "step_grass_run_5.ogg",
+   "step_grass_run_6.ogg"
+  ]
+ },
+ "step_grass_land": {
+  "group": "move",
+  "what": "landing on grass",
+  "loop": false,
+  "seconds": 0.245,
+  "files": [
+   "step_grass_land_1.ogg",
+   "step_grass_land_2.ogg",
+   "step_grass_land_3.ogg",
+   "step_grass_land_4.ogg",
+   "step_grass_land_5.ogg",
+   "step_grass_land_6.ogg"
+  ]
+ },
+ "step_mattress": {
+  "group": "move",
+  "what": "walking on mattress",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "step_mattress_1.ogg",
+   "step_mattress_2.ogg",
+   "step_mattress_3.ogg",
+   "step_mattress_4.ogg",
+   "step_mattress_5.ogg",
+   "step_mattress_6.ogg"
+  ]
+ },
+ "step_mattress_run": {
+  "group": "move",
+  "what": "running on mattress",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "step_mattress_run_1.ogg",
+   "step_mattress_run_2.ogg",
+   "step_mattress_run_3.ogg",
+   "step_mattress_run_4.ogg",
+   "step_mattress_run_5.ogg",
+   "step_mattress_run_6.ogg"
+  ]
+ },
+ "step_mattress_land": {
+  "group": "move",
+  "what": "landing on mattress",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "step_mattress_land_1.ogg",
+   "step_mattress_land_2.ogg",
+   "step_mattress_land_3.ogg",
+   "step_mattress_land_4.ogg",
+   "step_mattress_land_5.ogg",
+   "step_mattress_land_6.ogg"
+  ]
+ },
+ "step_canvas": {
+  "group": "move",
+  "what": "walking on canvas",
+  "loop": false,
+  "seconds": 0.35,
+  "files": [
+   "step_canvas_1.ogg",
+   "step_canvas_2.ogg",
+   "step_canvas_3.ogg",
+   "step_canvas_4.ogg",
+   "step_canvas_5.ogg",
+   "step_canvas_6.ogg"
+  ]
+ },
+ "step_canvas_run": {
+  "group": "move",
+  "what": "running on canvas",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "step_canvas_run_1.ogg",
+   "step_canvas_run_2.ogg",
+   "step_canvas_run_3.ogg",
+   "step_canvas_run_4.ogg",
+   "step_canvas_run_5.ogg",
+   "step_canvas_run_6.ogg"
+  ]
+ },
+ "step_canvas_land": {
+  "group": "move",
+  "what": "landing on canvas",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "step_canvas_land_1.ogg",
+   "step_canvas_land_2.ogg",
+   "step_canvas_land_3.ogg",
+   "step_canvas_land_4.ogg",
+   "step_canvas_land_5.ogg",
+   "step_canvas_land_6.ogg"
+  ]
+ },
+ "step_felt": {
+  "group": "move",
+  "what": "walking on felt",
+  "loop": false,
+  "seconds": 0.147,
+  "files": [
+   "step_felt_1.ogg",
+   "step_felt_2.ogg",
+   "step_felt_3.ogg",
+   "step_felt_4.ogg",
+   "step_felt_5.ogg",
+   "step_felt_6.ogg"
+  ]
+ },
+ "step_felt_run": {
+  "group": "move",
+  "what": "running on felt",
+  "loop": false,
+  "seconds": 0.12,
+  "files": [
+   "step_felt_run_1.ogg",
+   "step_felt_run_2.ogg",
+   "step_felt_run_3.ogg",
+   "step_felt_run_4.ogg",
+   "step_felt_run_5.ogg",
+   "step_felt_run_6.ogg"
+  ]
+ },
+ "step_felt_land": {
+  "group": "move",
+  "what": "landing on felt",
+  "loop": false,
+  "seconds": 0.179,
+  "files": [
+   "step_felt_land_1.ogg",
+   "step_felt_land_2.ogg",
+   "step_felt_land_3.ogg",
+   "step_felt_land_4.ogg",
+   "step_felt_land_5.ogg",
+   "step_felt_land_6.ogg"
+  ]
+ },
+ "step_sand": {
+  "group": "move",
+  "what": "walking on sand",
+  "loop": false,
+  "seconds": 0.21,
+  "files": [
+   "step_sand_1.ogg",
+   "step_sand_2.ogg",
+   "step_sand_3.ogg",
+   "step_sand_4.ogg",
+   "step_sand_5.ogg",
+   "step_sand_6.ogg"
+  ]
+ },
+ "step_sand_run": {
+  "group": "move",
+  "what": "running on sand",
+  "loop": false,
+  "seconds": 0.17,
+  "files": [
+   "step_sand_run_1.ogg",
+   "step_sand_run_2.ogg",
+   "step_sand_run_3.ogg",
+   "step_sand_run_4.ogg",
+   "step_sand_run_5.ogg",
+   "step_sand_run_6.ogg"
+  ]
+ },
+ "step_sand_land": {
+  "group": "move",
+  "what": "landing on sand",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_sand_land_1.ogg",
+   "step_sand_land_2.ogg",
+   "step_sand_land_3.ogg",
+   "step_sand_land_4.ogg",
+   "step_sand_land_5.ogg",
+   "step_sand_land_6.ogg"
+  ]
+ },
+ "step_earth": {
+  "group": "move",
+  "what": "walking on earth",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_earth_1.ogg",
+   "step_earth_2.ogg",
+   "step_earth_3.ogg",
+   "step_earth_4.ogg",
+   "step_earth_5.ogg",
+   "step_earth_6.ogg"
+  ]
+ },
+ "step_earth_run": {
+  "group": "move",
+  "what": "running on earth",
+  "loop": false,
+  "seconds": 0.184,
+  "files": [
+   "step_earth_run_1.ogg",
+   "step_earth_run_2.ogg",
+   "step_earth_run_3.ogg",
+   "step_earth_run_4.ogg",
+   "step_earth_run_5.ogg",
+   "step_earth_run_6.ogg"
+  ]
+ },
+ "step_earth_land": {
+  "group": "move",
+  "what": "landing on earth",
+  "loop": false,
+  "seconds": 0.196,
+  "files": [
+   "step_earth_land_1.ogg",
+   "step_earth_land_2.ogg",
+   "step_earth_land_3.ogg",
+   "step_earth_land_4.ogg",
+   "step_earth_land_5.ogg",
+   "step_earth_land_6.ogg"
+  ]
+ },
+ "step_gravel": {
+  "group": "move",
+  "what": "walking on gravel",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_gravel_1.ogg",
+   "step_gravel_2.ogg",
+   "step_gravel_3.ogg",
+   "step_gravel_4.ogg",
+   "step_gravel_5.ogg",
+   "step_gravel_6.ogg"
+  ]
+ },
+ "step_gravel_run": {
+  "group": "move",
+  "what": "running on gravel",
+  "loop": false,
+  "seconds": 0.183,
+  "files": [
+   "step_gravel_run_1.ogg",
+   "step_gravel_run_2.ogg",
+   "step_gravel_run_3.ogg",
+   "step_gravel_run_4.ogg",
+   "step_gravel_run_5.ogg",
+   "step_gravel_run_6.ogg"
+  ]
+ },
+ "step_gravel_land": {
+  "group": "move",
+  "what": "landing on gravel",
+  "loop": false,
+  "seconds": 0.195,
+  "files": [
+   "step_gravel_land_1.ogg",
+   "step_gravel_land_2.ogg",
+   "step_gravel_land_3.ogg",
+   "step_gravel_land_4.ogg",
+   "step_gravel_land_5.ogg",
+   "step_gravel_land_6.ogg"
+  ]
+ },
+ "step_asphalt": {
+  "group": "move",
+  "what": "walking on asphalt",
+  "loop": false,
+  "seconds": 0.173,
+  "files": [
+   "step_asphalt_1.ogg",
+   "step_asphalt_2.ogg",
+   "step_asphalt_3.ogg",
+   "step_asphalt_4.ogg",
+   "step_asphalt_5.ogg",
+   "step_asphalt_6.ogg"
+  ]
+ },
+ "step_asphalt_run": {
+  "group": "move",
+  "what": "running on asphalt",
+  "loop": false,
+  "seconds": 0.168,
+  "files": [
+   "step_asphalt_run_1.ogg",
+   "step_asphalt_run_2.ogg",
+   "step_asphalt_run_3.ogg",
+   "step_asphalt_run_4.ogg",
+   "step_asphalt_run_5.ogg",
+   "step_asphalt_run_6.ogg"
+  ]
+ },
+ "step_asphalt_land": {
+  "group": "move",
+  "what": "landing on asphalt",
+  "loop": false,
+  "seconds": 0.179,
+  "files": [
+   "step_asphalt_land_1.ogg",
+   "step_asphalt_land_2.ogg",
+   "step_asphalt_land_3.ogg",
+   "step_asphalt_land_4.ogg",
+   "step_asphalt_land_5.ogg",
+   "step_asphalt_land_6.ogg"
+  ]
+ },
+ "step_stone": {
+  "group": "move",
+  "what": "walking on stone",
+  "loop": false,
+  "seconds": 0.13,
+  "files": [
+   "step_stone_1.ogg",
+   "step_stone_2.ogg",
+   "step_stone_3.ogg",
+   "step_stone_4.ogg",
+   "step_stone_5.ogg",
+   "step_stone_6.ogg"
+  ]
+ },
+ "step_stone_run": {
+  "group": "move",
+  "what": "running on stone",
+  "loop": false,
+  "seconds": 0.119,
+  "files": [
+   "step_stone_run_1.ogg",
+   "step_stone_run_2.ogg",
+   "step_stone_run_3.ogg",
+   "step_stone_run_4.ogg",
+   "step_stone_run_5.ogg",
+   "step_stone_run_6.ogg"
+  ]
+ },
+ "step_stone_land": {
+  "group": "move",
+  "what": "landing on stone",
+  "loop": false,
+  "seconds": 0.179,
+  "files": [
+   "step_stone_land_1.ogg",
+   "step_stone_land_2.ogg",
+   "step_stone_land_3.ogg",
+   "step_stone_land_4.ogg",
+   "step_stone_land_5.ogg",
+   "step_stone_land_6.ogg"
+  ]
+ },
+ "step_wood": {
+  "group": "move",
+  "what": "walking on wood",
+  "loop": false,
+  "seconds": 0.259,
+  "files": [
+   "step_wood_1.ogg",
+   "step_wood_2.ogg",
+   "step_wood_3.ogg",
+   "step_wood_4.ogg",
+   "step_wood_5.ogg",
+   "step_wood_6.ogg"
+  ]
+ },
+ "step_wood_run": {
+  "group": "move",
+  "what": "running on wood",
+  "loop": false,
+  "seconds": 0.265,
+  "files": [
+   "step_wood_run_1.ogg",
+   "step_wood_run_2.ogg",
+   "step_wood_run_3.ogg",
+   "step_wood_run_4.ogg",
+   "step_wood_run_5.ogg",
+   "step_wood_run_6.ogg"
+  ]
+ },
+ "step_wood_land": {
+  "group": "move",
+  "what": "landing on wood",
+  "loop": false,
+  "seconds": 0.278,
+  "files": [
+   "step_wood_land_1.ogg",
+   "step_wood_land_2.ogg",
+   "step_wood_land_3.ogg",
+   "step_wood_land_4.ogg",
+   "step_wood_land_5.ogg",
+   "step_wood_land_6.ogg"
+  ]
+ },
+ "step_tile": {
+  "group": "move",
+  "what": "walking on tile",
+  "loop": false,
+  "seconds": 0.13,
+  "files": [
+   "step_tile_1.ogg",
+   "step_tile_2.ogg",
+   "step_tile_3.ogg",
+   "step_tile_4.ogg",
+   "step_tile_5.ogg",
+   "step_tile_6.ogg"
+  ]
+ },
+ "step_tile_run": {
+  "group": "move",
+  "what": "running on tile",
+  "loop": false,
+  "seconds": 0.119,
+  "files": [
+   "step_tile_run_1.ogg",
+   "step_tile_run_2.ogg",
+   "step_tile_run_3.ogg",
+   "step_tile_run_4.ogg",
+   "step_tile_run_5.ogg",
+   "step_tile_run_6.ogg"
+  ]
+ },
+ "step_tile_land": {
+  "group": "move",
+  "what": "landing on tile",
+  "loop": false,
+  "seconds": 0.179,
+  "files": [
+   "step_tile_land_1.ogg",
+   "step_tile_land_2.ogg",
+   "step_tile_land_3.ogg",
+   "step_tile_land_4.ogg",
+   "step_tile_land_5.ogg",
+   "step_tile_land_6.ogg"
+  ]
+ },
+ "step_metal": {
+  "group": "move",
+  "what": "walking on metal",
+  "loop": false,
+  "seconds": 0.395,
+  "files": [
+   "step_metal_1.ogg",
+   "step_metal_2.ogg",
+   "step_metal_3.ogg",
+   "step_metal_4.ogg",
+   "step_metal_5.ogg",
+   "step_metal_6.ogg"
+  ]
+ },
+ "step_metal_run": {
+  "group": "move",
+  "what": "running on metal",
+  "loop": false,
+  "seconds": 0.4,
+  "files": [
+   "step_metal_run_1.ogg",
+   "step_metal_run_2.ogg",
+   "step_metal_run_3.ogg",
+   "step_metal_run_4.ogg",
+   "step_metal_run_5.ogg",
+   "step_metal_run_6.ogg"
+  ]
+ },
+ "step_metal_land": {
+  "group": "move",
+  "what": "landing on metal",
+  "loop": false,
+  "seconds": 0.4,
+  "files": [
+   "step_metal_land_1.ogg",
+   "step_metal_land_2.ogg",
+   "step_metal_land_3.ogg",
+   "step_metal_land_4.ogg",
+   "step_metal_land_5.ogg",
+   "step_metal_land_6.ogg"
+  ]
+ },
+ "step_grate": {
+  "group": "move",
+  "what": "walking on grate",
+  "loop": false,
+  "seconds": 0.308,
+  "files": [
+   "step_grate_1.ogg",
+   "step_grate_2.ogg",
+   "step_grate_3.ogg",
+   "step_grate_4.ogg",
+   "step_grate_5.ogg",
+   "step_grate_6.ogg"
+  ]
+ },
+ "step_grate_run": {
+  "group": "move",
+  "what": "running on grate",
+  "loop": false,
+  "seconds": 0.315,
+  "files": [
+   "step_grate_run_1.ogg",
+   "step_grate_run_2.ogg",
+   "step_grate_run_3.ogg",
+   "step_grate_run_4.ogg",
+   "step_grate_run_5.ogg",
+   "step_grate_run_6.ogg"
+  ]
+ },
+ "step_grate_land": {
+  "group": "move",
+  "what": "landing on grate",
+  "loop": false,
+  "seconds": 0.329,
+  "files": [
+   "step_grate_land_1.ogg",
+   "step_grate_land_2.ogg",
+   "step_grate_land_3.ogg",
+   "step_grate_land_4.ogg",
+   "step_grate_land_5.ogg",
+   "step_grate_land_6.ogg"
+  ]
+ },
+ "step_shards": {
+  "group": "move",
+  "what": "walking on shards",
+  "loop": false,
+  "seconds": 0.329,
+  "files": [
+   "step_shards_1.ogg",
+   "step_shards_2.ogg",
+   "step_shards_3.ogg",
+   "step_shards_4.ogg",
+   "step_shards_5.ogg",
+   "step_shards_6.ogg"
+  ]
+ },
+ "step_shards_run": {
+  "group": "move",
+  "what": "running on shards",
+  "loop": false,
+  "seconds": 0.303,
+  "files": [
+   "step_shards_run_1.ogg",
+   "step_shards_run_2.ogg",
+   "step_shards_run_3.ogg",
+   "step_shards_run_4.ogg",
+   "step_shards_run_5.ogg",
+   "step_shards_run_6.ogg"
+  ]
+ },
+ "step_shards_land": {
+  "group": "move",
+  "what": "landing on shards",
+  "loop": false,
+  "seconds": 0.307,
+  "files": [
+   "step_shards_land_1.ogg",
+   "step_shards_land_2.ogg",
+   "step_shards_land_3.ogg",
+   "step_shards_land_4.ogg",
+   "step_shards_land_5.ogg",
+   "step_shards_land_6.ogg"
+  ]
+ },
+ "step_water": {
+  "group": "move",
+  "what": "walking on water",
+  "loop": false,
+  "seconds": 0.283,
+  "files": [
+   "step_water_1.ogg",
+   "step_water_2.ogg",
+   "step_water_3.ogg",
+   "step_water_4.ogg",
+   "step_water_5.ogg",
+   "step_water_6.ogg"
+  ]
+ },
+ "step_water_run": {
+  "group": "move",
+  "what": "running on water",
+  "loop": false,
+  "seconds": 0.287,
+  "files": [
+   "step_water_run_1.ogg",
+   "step_water_run_2.ogg",
+   "step_water_run_3.ogg",
+   "step_water_run_4.ogg",
+   "step_water_run_5.ogg",
+   "step_water_run_6.ogg"
+  ]
+ },
+ "step_water_land": {
+  "group": "move",
+  "what": "landing on water",
+  "loop": false,
+  "seconds": 0.291,
+  "files": [
+   "step_water_land_1.ogg",
+   "step_water_land_2.ogg",
+   "step_water_land_3.ogg",
+   "step_water_land_4.ogg",
+   "step_water_land_5.ogg",
+   "step_water_land_6.ogg"
+  ]
+ },
+ "step_sludge": {
+  "group": "move",
+  "what": "walking on sludge",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_sludge_1.ogg",
+   "step_sludge_2.ogg",
+   "step_sludge_3.ogg",
+   "step_sludge_4.ogg",
+   "step_sludge_5.ogg",
+   "step_sludge_6.ogg"
+  ]
+ },
+ "step_sludge_run": {
+  "group": "move",
+  "what": "running on sludge",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_sludge_run_1.ogg",
+   "step_sludge_run_2.ogg",
+   "step_sludge_run_3.ogg",
+   "step_sludge_run_4.ogg",
+   "step_sludge_run_5.ogg",
+   "step_sludge_run_6.ogg"
+  ]
+ },
+ "step_sludge_land": {
+  "group": "move",
+  "what": "landing on sludge",
+  "loop": false,
+  "seconds": 0.212,
+  "files": [
+   "step_sludge_land_1.ogg",
+   "step_sludge_land_2.ogg",
+   "step_sludge_land_3.ogg",
+   "step_sludge_land_4.ogg",
+   "step_sludge_land_5.ogg",
+   "step_sludge_land_6.ogg"
+  ]
+ },
+ "step_glass": {
+  "group": "move",
+  "what": "hand or shoe squeaks on a window",
+  "loop": false,
+  "seconds": 0.3,
+  "files": [
+   "step_glass_1.ogg",
+   "step_glass_2.ogg",
+   "step_glass_3.ogg",
+   "step_glass_4.ogg",
+   "step_glass_5.ogg",
+   "step_glass_6.ogg"
+  ]
+ },
+ "step_wall": {
+  "group": "move",
+  "what": "quick shoe on a brick wall",
+  "loop": false,
+  "seconds": 0.096,
+  "files": [
+   "step_wall_1.ogg",
+   "step_wall_2.ogg",
+   "step_wall_3.ogg",
+   "step_wall_4.ogg",
+   "step_wall_5.ogg",
+   "step_wall_6.ogg"
+  ]
+ },
+ "land_soft": {
+  "group": "move",
+  "what": "light landing on both feet",
+  "loop": false,
+  "seconds": 0.214,
+  "files": [
+   "land_soft_1.ogg",
+   "land_soft_2.ogg",
+   "land_soft_3.ogg"
+  ]
+ },
+ "land_roll": {
+  "group": "move",
+  "what": "landing and rolling over",
+  "loop": false,
+  "seconds": 0.548,
+  "files": [
+   "land_roll_1.ogg",
+   "land_roll_2.ogg"
+  ]
+ },
+ "land_hard": {
+  "group": "move",
+  "what": "hard heavy landing",
+  "loop": false,
+  "seconds": 0.3,
+  "files": [
+   "land_hard_1.ogg",
+   "land_hard_2.ogg",
+   "land_hard_3.ogg"
+  ]
+ },
+ "land_big": {
+  "group": "move",
+  "what": "body slams down and cracks the pavement",
+  "loop": false,
+  "seconds": 0.856,
+  "files": [
+   "land_big_1.ogg",
+   "land_big_2.ogg"
+  ]
+ },
+ "slide": {
+  "group": "move",
+  "what": "shoes sliding over asphalt",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "slide.wav"
+  ]
+ },
+ "heels_dig": {
+  "group": "move",
+  "what": "heels dug into asphalt behind a car, rubber and grit",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "heels_dig.wav"
+  ]
+ },
+ "drag_sparks": {
+  "group": "move",
+  "what": "a short shower of sparks under a shoe",
+  "loop": false,
+  "seconds": 0.31,
+  "files": [
+   "drag_sparks_1.ogg",
+   "drag_sparks_2.ogg",
+   "drag_sparks_3.ogg"
+  ]
+ },
+ "skim": {
+  "group": "move",
+  "what": "feet skim over water",
+  "loop": false,
+  "seconds": 0.456,
+  "files": [
+   "skim_1.ogg",
+   "skim_2.ogg"
+  ]
+ },
+ "water_slap": {
+  "group": "move",
+  "what": "body slaps flat on water and skips on",
+  "loop": false,
+  "seconds": 0.779,
+  "files": [
+   "water_slap_1.ogg",
+   "water_slap_2.ogg",
+   "water_slap_3.ogg"
+  ]
+ },
+ "splash_big": {
+  "group": "move",
+  "what": "person falls into deep water",
+  "loop": false,
+  "seconds": 1.506,
+  "files": [
+   "splash_big_1.ogg",
+   "splash_big_2.ogg"
+  ]
+ },
+ "punch": {
+  "group": "fight",
+  "what": "punch lands",
+  "loop": false,
+  "seconds": 0.14,
+  "files": [
+   "punch_1.ogg",
+   "punch_2.ogg",
+   "punch_3.ogg",
+   "punch_4.ogg",
+   "punch_5.ogg"
+  ]
+ },
+ "punch_heavy": {
+  "group": "fight",
+  "what": "very hard punch lands",
+  "loop": false,
+  "seconds": 0.28,
+  "files": [
+   "punch_heavy_1.ogg",
+   "punch_heavy_2.ogg",
+   "punch_heavy_3.ogg"
+  ]
+ },
+ "kick": {
+  "group": "fight",
+  "what": "kick lands",
+  "loop": false,
+  "seconds": 0.22,
+  "files": [
+   "kick_1.ogg",
+   "kick_2.ogg",
+   "kick_3.ogg",
+   "kick_4.ogg"
+  ]
+ },
+ "launch": {
+  "group": "fight",
+  "what": "uppercut throws somebody into the air",
+  "loop": false,
+  "seconds": 0.52,
+  "files": [
+   "launch_1.ogg",
+   "launch_2.ogg"
+  ]
+ },
+ "swish": {
+  "group": "fight",
+  "what": "fist swings through the air and misses",
+  "loop": false,
+  "seconds": 0.26,
+  "files": [
+   "swish_1.ogg",
+   "swish_2.ogg",
+   "swish_3.ogg",
+   "swish_4.ogg"
+  ]
+ },
+ "block": {
+  "group": "fight",
+  "what": "blow is blocked with the forearm",
+  "loop": false,
+  "seconds": 0.12,
+  "files": [
+   "block_1.ogg",
+   "block_2.ogg",
+   "block_3.ogg"
+  ]
+ },
+ "dodge": {
+  "group": "fight",
+  "what": "quick step aside",
+  "loop": false,
+  "seconds": 0.26,
+  "files": [
+   "dodge_1.ogg",
+   "dodge_2.ogg"
+  ]
+ },
+ "grab": {
+  "group": "fight",
+  "what": "hands grab a jacket",
+  "loop": false,
+  "seconds": 0.175,
+  "files": [
+   "grab_1.ogg",
+   "grab_2.ogg",
+   "grab_3.ogg"
+  ]
+ },
+ "throw": {
+  "group": "fight",
+  "what": "person is thrown",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "throw_1.ogg",
+   "throw_2.ogg"
+  ]
+ },
+ "bat": {
+  "group": "fight",
+  "what": "wooden bat hits somebody",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "bat_1.ogg",
+   "bat_2.ogg"
+  ]
+ },
+ "heads": {
+  "group": "fight",
+  "what": "two heads knock together",
+  "loop": false,
+  "seconds": 0.151,
+  "files": [
+   "heads_1.ogg",
+   "heads_2.ogg"
+  ]
+ },
+ "dazed": {
+  "group": "fight",
+  "what": "high ringing tone after a blow",
+  "loop": false,
+  "seconds": 0.8,
+  "files": [
+   "dazed.ogg"
+  ]
+ },
+ "finisher": {
+  "group": "fight",
+  "what": "final knockout blow, huge impact",
+  "loop": false,
+  "seconds": 0.848,
+  "files": [
+   "finisher_1.ogg",
+   "finisher_2.ogg",
+   "finisher_3.ogg"
+  ]
+ },
+ "body_ground": {
+  "group": "fight",
+  "what": "body falls on the ground",
+  "loop": false,
+  "seconds": 0.223,
+  "files": [
+   "body_ground_1.ogg",
+   "body_ground_2.ogg",
+   "body_ground_3.ogg",
+   "body_ground_4.ogg"
+  ]
+ },
+ "body_wall": {
+  "group": "fight",
+  "what": "body slams into a brick wall",
+  "loop": false,
+  "seconds": 0.58,
+  "files": [
+   "body_wall_1.ogg",
+   "body_wall_2.ogg",
+   "body_wall_3.ogg"
+  ]
+ },
+ "body_car": {
+  "group": "fight",
+  "what": "body crashes onto a car, metal dents",
+  "loop": false,
+  "seconds": 0.7,
+  "files": [
+   "body_car_1.ogg",
+   "body_car_2.ogg",
+   "body_car_3.ogg"
+  ]
+ },
+ "body_sign": {
+  "group": "fight",
+  "what": "body hits a metal sign that rattles",
+  "loop": false,
+  "seconds": 1.2,
+  "files": [
+   "body_sign_1.ogg",
+   "body_sign_2.ogg"
+  ]
+ },
+ "body_metal": {
+  "group": "fight",
+  "what": "body hits a big hollow steel container",
+  "loop": false,
+  "seconds": 1.367,
+  "files": [
+   "body_metal_1.ogg",
+   "body_metal_2.ogg"
+  ]
+ },
+ "body_wood": {
+  "group": "fight",
+  "what": "wooden stall breaks",
+  "loop": false,
+  "seconds": 0.6,
+  "files": [
+   "body_wood_1.ogg",
+   "body_wood_2.ogg",
+   "body_wood_3.ogg"
+  ]
+ },
+ "body_bin": {
+  "group": "fight",
+  "what": "dustbin is knocked over and clatters",
+  "loop": false,
+  "seconds": 1.3,
+  "files": [
+   "body_bin_1.ogg",
+   "body_bin_2.ogg"
+  ]
+ },
+ "weapon_drop": {
+  "group": "fight",
+  "what": "gun or knife clatters on the pavement",
+  "loop": false,
+  "seconds": 0.44,
+  "files": [
+   "weapon_drop_1.ogg",
+   "weapon_drop_2.ogg"
+  ]
+ },
+ "hang_sway": {
+  "group": "fight",
+  "what": "rope swings and creaks",
+  "loop": false,
+  "seconds": 1.437,
+  "files": [
+   "hang_sway_1.ogg",
+   "hang_sway_2.ogg"
+  ]
+ },
+ "bin_bell": {
+  "group": "fight",
+  "what": "metal bin on a head is struck and rings like a bell",
+  "loop": false,
+  "seconds": 1.5,
+  "files": [
+   "bin_bell_1.ogg",
+   "bin_bell_2.ogg",
+   "bin_bell_3.ogg"
+  ]
+ },
+ "bin_bell_low": {
+  "group": "fight",
+  "what": "metal bin on a head is struck hard and rings deep and long",
+  "loop": false,
+  "seconds": 2.2,
+  "files": [
+   "bin_bell_low_1.ogg",
+   "bin_bell_low_2.ogg"
+  ]
+ },
+ "bin_bell_high": {
+  "group": "fight",
+  "what": "metal bin rings thin and high at its rim",
+  "loop": false,
+  "seconds": 0.9,
+  "files": [
+   "bin_bell_high_1.ogg",
+   "bin_bell_high_2.ogg",
+   "bin_bell_high_3.ogg"
+  ]
+ },
+ "awning_boing": {
+  "group": "fight",
+  "what": "heavy cloth over a shop catches somebody, booms and throws him off",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "awning_boing_1.ogg",
+   "awning_boing_2.ogg",
+   "awning_boing_3.ogg"
+  ]
+ },
+ "awning_rip": {
+  "group": "fight",
+  "what": "heavy cloth rips and its metal frame gives way",
+  "loop": false,
+  "seconds": 0.903,
+  "files": [
+   "awning_rip_1.ogg",
+   "awning_rip_2.ogg"
+  ]
+ },
+ "lid_creak": {
+  "group": "fight",
+  "what": "lid of a dumpster is pushed open from inside",
+  "loop": false,
+  "seconds": 0.789,
+  "files": [
+   "lid_creak_1.ogg",
+   "lid_creak_2.ogg"
+  ]
+ },
+ "roll_over": {
+  "group": "fight",
+  "what": "tied up person rolls over on the asphalt",
+  "loop": false,
+  "seconds": 0.17,
+  "files": [
+   "roll_over_1.ogg",
+   "roll_over_2.ogg",
+   "roll_over_3.ogg",
+   "roll_over_4.ogg",
+   "roll_over_5.ogg"
+  ]
+ },
+ "dumpster_boom": {
+  "group": "fight",
+  "what": "big empty steel container is hit and booms",
+  "loop": false,
+  "seconds": 1.813,
+  "files": [
+   "dumpster_boom_1.ogg",
+   "dumpster_boom_2.ogg",
+   "dumpster_boom_3.ogg"
+  ]
+ },
+ "dumpster_roll": {
+  "group": "fight",
+  "what": "steel wheels rattle over the street, a piece of it",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "dumpster_roll_1.ogg",
+   "dumpster_roll_2.ogg",
+   "dumpster_roll_3.ogg",
+   "dumpster_roll_4.ogg",
+   "dumpster_roll_5.ogg",
+   "dumpster_roll_6.ogg"
+  ]
+ },
+ "dumpster_lid": {
+  "group": "fight",
+  "what": "lid of a dumpster claps shut",
+  "loop": false,
+  "seconds": 0.456,
+  "files": [
+   "dumpster_lid_1.ogg",
+   "dumpster_lid_2.ogg",
+   "dumpster_lid_3.ogg"
+  ]
+ },
+ "car_idle": {
+  "group": "cars",
+  "what": "car engine idling",
+  "loop": true,
+  "seconds": 2.4,
+  "files": [
+   "car_idle.wav"
+  ]
+ },
+ "car_run": {
+  "group": "cars",
+  "what": "car engine accelerating hard",
+  "loop": true,
+  "seconds": 2,
+  "files": [
+   "car_run.wav"
+  ]
+ },
+ "truck_run": {
+  "group": "cars",
+  "what": "big diesel truck or bus engine",
+  "loop": true,
+  "seconds": 2.4,
+  "files": [
+   "truck_run.wav"
+  ]
+ },
+ "bike_run": {
+  "group": "cars",
+  "what": "motorbike engine at speed",
+  "loop": true,
+  "seconds": 2,
+  "files": [
+   "bike_run.wav"
+  ]
+ },
+ "tyre_roll": {
+  "group": "cars",
+  "what": "car tyres rolling fast on asphalt",
+  "loop": true,
+  "seconds": 5,
+  "files": [
+   "tyre_roll.ogg"
+  ]
+ },
+ "car_pass": {
+  "group": "cars",
+  "what": "car drives past",
+  "loop": false,
+  "seconds": 2.2,
+  "files": [
+   "car_pass_1.ogg",
+   "car_pass_2.ogg",
+   "car_pass_3.ogg"
+  ]
+ },
+ "engine_start": {
+  "group": "cars",
+  "what": "car engine starts",
+  "loop": false,
+  "seconds": 2.3,
+  "files": [
+   "engine_start.ogg"
+  ]
+ },
+ "tyre_skid": {
+  "group": "cars",
+  "what": "tyres screech in a long skid",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "tyre_skid.wav"
+  ]
+ },
+ "brake_squeal": {
+  "group": "cars",
+  "what": "car brakes squeal",
+  "loop": false,
+  "seconds": 0.65,
+  "files": [
+   "brake_squeal_1.ogg",
+   "brake_squeal_2.ogg",
+   "brake_squeal_3.ogg"
+  ]
+ },
+ "air_brake": {
+  "group": "cars",
+  "what": "bus lets off its air brakes",
+  "loop": false,
+  "seconds": 0.715,
+  "files": [
+   "air_brake_1.ogg",
+   "air_brake_2.ogg"
+  ]
+ },
+ "horn_car": {
+  "group": "cars",
+  "what": "car horn honks",
+  "loop": false,
+  "seconds": 0.75,
+  "files": [
+   "horn_car_1.ogg",
+   "horn_car_2.ogg",
+   "horn_car_3.ogg",
+   "horn_car_4.ogg"
+  ]
+ },
+ "horn_truck": {
+  "group": "cars",
+  "what": "deep loud truck horn",
+  "loop": false,
+  "seconds": 1.315,
+  "files": [
+   "horn_truck_1.ogg",
+   "horn_truck_2.ogg"
+  ]
+ },
+ "horn_bike": {
+  "group": "cars",
+  "what": "small scooter horn",
+  "loop": false,
+  "seconds": 0.35,
+  "files": [
+   "horn_bike.ogg"
+  ]
+ },
+ "crash_light": {
+  "group": "cars",
+  "what": "fender bender, car bumps into a car",
+  "loop": false,
+  "seconds": 0.735,
+  "files": [
+   "crash_light_1.ogg",
+   "crash_light_2.ogg",
+   "crash_light_3.ogg"
+  ]
+ },
+ "crash_heavy": {
+  "group": "cars",
+  "what": "loud car crash with metal and glass",
+  "loop": false,
+  "seconds": 1.411,
+  "files": [
+   "crash_heavy_1.ogg",
+   "crash_heavy_2.ogg",
+   "crash_heavy_3.ogg"
+  ]
+ },
+ "car_scrape": {
+  "group": "cars",
+  "what": "metal scrapes along concrete",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "car_scrape.wav"
+  ]
+ },
+ "car_land": {
+  "group": "cars",
+  "what": "person lands on a car roof",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "car_land_1.ogg",
+   "car_land_2.ogg"
+  ]
+ },
+ "car_door": {
+  "group": "cars",
+  "what": "car door slams",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "car_door_1.ogg",
+   "car_door_2.ogg",
+   "car_door_3.ogg"
+  ]
+ },
+ "car_open": {
+  "group": "cars",
+  "what": "car door opens",
+  "loop": false,
+  "seconds": 0.31,
+  "files": [
+   "car_open_1.ogg",
+   "car_open_2.ogg"
+  ]
+ },
+ "tyre_burst": {
+  "group": "cars",
+  "what": "tyre bursts",
+  "loop": false,
+  "seconds": 0.82,
+  "files": [
+   "tyre_burst.ogg"
+  ]
+ },
+ "siren_police": {
+  "group": "cars",
+  "what": "police siren wailing",
+  "loop": true,
+  "seconds": 5,
+  "files": [
+   "siren_police.ogg"
+  ]
+ },
+ "siren_police_fast": {
+  "group": "cars",
+  "what": "police siren yelping quickly",
+  "loop": true,
+  "seconds": 1.8,
+  "files": [
+   "siren_police_fast.wav"
+  ]
+ },
+ "siren_whoop": {
+  "group": "cars",
+  "what": "a patrol car says hello with its siren, four yelps",
+  "loop": false,
+  "seconds": 1.189,
+  "files": [
+   "siren_whoop.ogg"
+  ]
+ },
+ "siren_ambulance": {
+  "group": "cars",
+  "what": "ambulance siren with two notes",
+  "loop": true,
+  "seconds": 2.6,
+  "files": [
+   "siren_ambulance.wav"
+  ]
+ },
+ "siren_fire": {
+  "group": "cars",
+  "what": "fire engine siren, deep and slow",
+  "loop": true,
+  "seconds": 8,
+  "files": [
+   "siren_fire.ogg"
+  ]
+ },
+ "train_run": {
+  "group": "cars",
+  "what": "elevated train rattles over the rails",
+  "loop": true,
+  "seconds": 4.2,
+  "files": [
+   "train_run.ogg"
+  ]
+ },
+ "train_screech": {
+  "group": "cars",
+  "what": "train wheels screech in a curve",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "train_screech.ogg"
+  ]
+ },
+ "train_horn": {
+  "group": "cars",
+  "what": "train horn blows",
+  "loop": false,
+  "seconds": 2.495,
+  "files": [
+   "train_horn_1.ogg",
+   "train_horn_2.ogg"
+  ]
+ },
+ "train_brake": {
+  "group": "cars",
+  "what": "train brakes hard with sparks",
+  "loop": false,
+  "seconds": 2.65,
+  "files": [
+   "train_brake.ogg"
+  ]
+ },
+ "helicopter": {
+  "group": "cars",
+  "what": "helicopter flying",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "helicopter.wav"
+  ]
+ },
+ "boat_run": {
+  "group": "cars",
+  "what": "small motor boat",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "boat_run.wav"
+  ]
+ },
+ "ship_horn": {
+  "group": "cars",
+  "what": "ship horn in the harbour",
+  "loop": false,
+  "seconds": 3.793,
+  "files": [
+   "ship_horn_1.ogg",
+   "ship_horn_2.ogg"
+  ]
+ },
+ "metal_groan": {
+  "group": "cars",
+  "what": "big steel structure groans under strain",
+  "loop": false,
+  "seconds": 2.574,
+  "files": [
+   "metal_groan_1.ogg",
+   "metal_groan_2.ogg",
+   "metal_groan_3.ogg"
+  ]
+ },
+ "cable_snap": {
+  "group": "cars",
+  "what": "thick steel cable snaps and whips",
+  "loop": false,
+  "seconds": 1.303,
+  "files": [
+   "cable_snap.ogg"
+  ]
+ },
+ "steel_crash": {
+  "group": "cars",
+  "what": "steel beams crash down",
+  "loop": false,
+  "seconds": 2.259,
+  "files": [
+   "steel_crash_1.ogg",
+   "steel_crash_2.ogg"
+  ]
+ },
+ "gun_pistol": {
+  "group": "danger",
+  "what": "pistol shot in a street",
+  "loop": false,
+  "seconds": 0.993,
+  "files": [
+   "gun_pistol_1.ogg",
+   "gun_pistol_2.ogg",
+   "gun_pistol_3.ogg"
+  ]
+ },
+ "gun_smg": {
+  "group": "danger",
+  "what": "submachine gun, one shot",
+  "loop": false,
+  "seconds": 0.792,
+  "files": [
+   "gun_smg_1.ogg",
+   "gun_smg_2.ogg",
+   "gun_smg_3.ogg",
+   "gun_smg_4.ogg"
+  ]
+ },
+ "gun_shotgun": {
+  "group": "danger",
+  "what": "shotgun blast",
+  "loop": false,
+  "seconds": 1.165,
+  "files": [
+   "gun_shotgun_1.ogg",
+   "gun_shotgun_2.ogg"
+  ]
+ },
+ "gun_rifle": {
+  "group": "danger",
+  "what": "rifle shot echoes between buildings",
+  "loop": false,
+  "seconds": 1.107,
+  "files": [
+   "gun_rifle_1.ogg",
+   "gun_rifle_2.ogg"
+  ]
+ },
+ "gun_far": {
+  "group": "danger",
+  "what": "distant gunshots",
+  "loop": false,
+  "seconds": 1.996,
+  "files": [
+   "gun_far_1.ogg",
+   "gun_far_2.ogg",
+   "gun_far_3.ogg"
+  ]
+ },
+ "gun_reload": {
+  "group": "danger",
+  "what": "gun is reloaded",
+  "loop": false,
+  "seconds": 0.672,
+  "files": [
+   "gun_reload_1.ogg",
+   "gun_reload_2.ogg"
+  ]
+ },
+ "gun_empty": {
+  "group": "danger",
+  "what": "empty gun clicks",
+  "loop": false,
+  "seconds": 0.063,
+  "files": [
+   "gun_empty.ogg"
+  ]
+ },
+ "shells": {
+  "group": "danger",
+  "what": "bullet cases tinkle on the ground",
+  "loop": false,
+  "seconds": 0.374,
+  "files": [
+   "shells_1.ogg",
+   "shells_2.ogg"
+  ]
+ },
+ "bullet_by": {
+  "group": "danger",
+  "what": "bullet whizzes past the ear",
+  "loop": false,
+  "seconds": 0.22,
+  "files": [
+   "bullet_by_1.ogg",
+   "bullet_by_2.ogg",
+   "bullet_by_3.ogg",
+   "bullet_by_4.ogg"
+  ]
+ },
+ "bullet_stone": {
+  "group": "danger",
+  "what": "bullet hits concrete",
+  "loop": false,
+  "seconds": 0.34,
+  "files": [
+   "bullet_stone_1.ogg",
+   "bullet_stone_2.ogg",
+   "bullet_stone_3.ogg"
+  ]
+ },
+ "bullet_metal": {
+  "group": "danger",
+  "what": "bullet ricochets off metal",
+  "loop": false,
+  "seconds": 0.486,
+  "files": [
+   "bullet_metal_1.ogg",
+   "bullet_metal_2.ogg",
+   "bullet_metal_3.ogg",
+   "bullet_metal_4.ogg"
+  ]
+ },
+ "glass_small": {
+  "group": "danger",
+  "what": "bottle breaks",
+  "loop": false,
+  "seconds": 0.704,
+  "files": [
+   "glass_small_1.ogg",
+   "glass_small_2.ogg",
+   "glass_small_3.ogg"
+  ]
+ },
+ "glass_big": {
+  "group": "danger",
+  "what": "big window shatters",
+  "loop": false,
+  "seconds": 1.77,
+  "files": [
+   "glass_big_1.ogg",
+   "glass_big_2.ogg",
+   "glass_big_3.ogg"
+  ]
+ },
+ "explosion": {
+  "group": "danger",
+  "what": "big explosion",
+  "loop": false,
+  "seconds": 2.368,
+  "files": [
+   "explosion_1.ogg",
+   "explosion_2.ogg",
+   "explosion_3.ogg"
+  ]
+ },
+ "explosion_far": {
+  "group": "danger",
+  "what": "distant explosion rumbles",
+  "loop": false,
+  "seconds": 3.163,
+  "files": [
+   "explosion_far_1.ogg",
+   "explosion_far_2.ogg"
+  ]
+ },
+ "collapse": {
+  "group": "danger",
+  "what": "wall or scaffold collapses, rubble falls",
+  "loop": false,
+  "seconds": 3.467,
+  "files": [
+   "collapse.ogg"
+  ]
+ },
+ "rubble": {
+  "group": "danger",
+  "what": "small stones fall",
+  "loop": false,
+  "seconds": 0.938,
+  "files": [
+   "rubble_1.ogg",
+   "rubble_2.ogg",
+   "rubble_3.ogg"
+  ]
+ },
+ "fire_small": {
+  "group": "danger",
+  "what": "small fire crackles",
+  "loop": true,
+  "seconds": 6,
+  "files": [
+   "fire_small.ogg"
+  ]
+ },
+ "fire_big": {
+  "group": "danger",
+  "what": "big fire roars",
+  "loop": true,
+  "seconds": 8,
+  "files": [
+   "fire_big.ogg"
+  ]
+ },
+ "fire_catch": {
+  "group": "danger",
+  "what": "fire flares up with a whoomp",
+  "loop": false,
+  "seconds": 0.9,
+  "files": [
+   "fire_catch_1.ogg",
+   "fire_catch_2.ogg"
+  ]
+ },
+ "steam": {
+  "group": "danger",
+  "what": "steam or fire extinguisher hisses",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "steam.wav"
+  ]
+ },
+ "alarm_shop": {
+  "group": "danger",
+  "what": "burglar alarm of a shop",
+  "loop": true,
+  "seconds": 1.6,
+  "files": [
+   "alarm_shop.wav"
+  ]
+ },
+ "alarm_bell": {
+  "group": "danger",
+  "what": "ringing alarm bell",
+  "loop": true,
+  "seconds": 2,
+  "files": [
+   "alarm_bell.wav"
+  ]
+ },
+ "alarm_car": {
+  "group": "danger",
+  "what": "car alarm",
+  "loop": true,
+  "seconds": 4.8,
+  "files": [
+   "alarm_car.ogg"
+  ]
+ },
+ "alarm_one": {
+  "group": "danger",
+  "what": "car alarm that beeps",
+  "loop": false,
+  "seconds": 1.282,
+  "files": [
+   "alarm_one.ogg"
+  ]
+ },
+ "alarm_two": {
+  "group": "danger",
+  "what": "car alarm that goes up and up",
+  "loop": false,
+  "seconds": 1.324,
+  "files": [
+   "alarm_two.ogg"
+  ]
+ },
+ "alarm_three": {
+  "group": "danger",
+  "what": "car alarm with two notes",
+  "loop": false,
+  "seconds": 1.301,
+  "files": [
+   "alarm_three.ogg"
+  ]
+ },
+ "alarm_four": {
+  "group": "danger",
+  "what": "car alarm that swings slowly up and down",
+  "loop": false,
+  "seconds": 1.324,
+  "files": [
+   "alarm_four.ogg"
+  ]
+ },
+ "horn_stuck": {
+  "group": "danger",
+  "what": "a car horn that does not stop",
+  "loop": true,
+  "seconds": 2,
+  "files": [
+   "horn_stuck.wav"
+  ]
+ },
+ "key_chirp": {
+  "group": "danger",
+  "what": "a car answers its key",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "key_chirp.ogg"
+  ]
+ },
+ "rocket_fuse": {
+  "group": "danger",
+  "what": "a fuse burns",
+  "loop": false,
+  "seconds": 1.6,
+  "files": [
+   "rocket_fuse_1.ogg",
+   "rocket_fuse_2.ogg"
+  ]
+ },
+ "rocket_hiss": {
+  "group": "danger",
+  "what": "a rocket flies past",
+  "loop": false,
+  "seconds": 1.138,
+  "files": [
+   "rocket_hiss_1.ogg",
+   "rocket_hiss_2.ogg",
+   "rocket_hiss_3.ogg"
+  ]
+ },
+ "rocket_burst": {
+  "group": "danger",
+  "what": "a rocket bursts and crackles",
+  "loop": false,
+  "seconds": 1.855,
+  "files": [
+   "rocket_burst_1.ogg",
+   "rocket_burst_2.ogg",
+   "rocket_burst_3.ogg"
+  ]
+ },
+ "rocket_far": {
+  "group": "danger",
+  "what": "rockets burst somewhere behind the houses",
+  "loop": false,
+  "seconds": 1.454,
+  "files": [
+   "rocket_far_1.ogg",
+   "rocket_far_2.ogg"
+  ]
+ },
+ "rocket_dud": {
+  "group": "danger",
+  "what": "a rocket fizzes and goes out",
+  "loop": false,
+  "seconds": 0.998,
+  "files": [
+   "rocket_dud.ogg"
+  ]
+ },
+ "rocket_lid": {
+  "group": "danger",
+  "what": "a bang under a heavy lid",
+  "loop": false,
+  "seconds": 0.4,
+  "files": [
+   "rocket_lid_1.ogg",
+   "rocket_lid_2.ogg",
+   "rocket_lid_3.ogg"
+  ]
+ },
+ "bucket_clank": {
+  "group": "danger",
+  "what": "a full bucket goes from hand to hand",
+  "loop": false,
+  "seconds": 0.35,
+  "files": [
+   "bucket_clank_1.ogg",
+   "bucket_clank_2.ogg",
+   "bucket_clank_3.ogg"
+  ]
+ },
+ "bucket_throw": {
+  "group": "danger",
+  "what": "a bucket of water is thrown on a fire",
+  "loop": false,
+  "seconds": 1.25,
+  "files": [
+   "bucket_throw_1.ogg",
+   "bucket_throw_2.ogg"
+  ]
+ },
+ "cough": {
+  "group": "danger",
+  "what": "somebody coughs in the smoke",
+  "loop": false,
+  "seconds": 0.83,
+  "files": [
+   "cough_1.ogg",
+   "cough_2.ogg",
+   "cough_3.ogg"
+  ]
+ },
+ "hose_swells": {
+  "group": "danger",
+  "what": "water shoots into a flat hose",
+  "loop": false,
+  "seconds": 1.7,
+  "files": [
+   "hose_swells.ogg"
+  ]
+ },
+ "car_empties": {
+  "group": "danger",
+  "what": "a car full of water is opened",
+  "loop": false,
+  "seconds": 2.086,
+  "files": [
+   "car_empties.ogg"
+  ]
+ },
+ "party_loop": {
+  "group": "danger",
+  "what": "dance music from a speaker on a roof",
+  "loop": true,
+  "seconds": 4.068,
+  "files": [
+   "party_loop.ogg"
+  ]
+ },
+ "alarm_smoke": {
+  "group": "danger",
+  "what": "smoke detector beeps",
+  "loop": true,
+  "seconds": 2.4,
+  "files": [
+   "alarm_smoke.wav"
+  ]
+ },
+ "call_out": {
+  "group": "people",
+  "what": "phone out of a pocket and unlocked",
+  "loop": false,
+  "seconds": 0.39,
+  "files": [
+   "call_out.ogg"
+  ]
+ },
+ "call_dials": {
+  "group": "people",
+  "what": "three keys and a dial tone",
+  "loop": false,
+  "seconds": 1.469,
+  "files": [
+   "call_dials.ogg"
+  ]
+ },
+ "call_picks": {
+  "group": "people",
+  "what": "somebody answers the phone",
+  "loop": false,
+  "seconds": 0.63,
+  "files": [
+   "call_picks.ogg"
+  ]
+ },
+ "call_ends": {
+  "group": "people",
+  "what": "phone call is cut off",
+  "loop": false,
+  "seconds": 0.64,
+  "files": [
+   "call_ends.ogg"
+  ]
+ },
+ "radio_police": {
+  "group": "people",
+  "what": "a voice on the police radio, no words",
+  "loop": false,
+  "seconds": 1.738,
+  "files": [
+   "radio_police_1.ogg",
+   "radio_police_2.ogg"
+  ]
+ },
+ "crowd_murmur": {
+  "group": "people",
+  "what": "crowd of people talking",
+  "loop": true,
+  "seconds": 12,
+  "files": [
+   "crowd_murmur.ogg"
+  ]
+ },
+ "crowd_excited": {
+  "group": "people",
+  "what": "excited crowd talking loudly",
+  "loop": true,
+  "seconds": 9,
+  "files": [
+   "crowd_excited.ogg"
+  ]
+ },
+ "crowd_panic": {
+  "group": "people",
+  "what": "crowd screams and runs away",
+  "loop": true,
+  "seconds": 9,
+  "files": [
+   "crowd_panic.ogg"
+  ]
+ },
+ "gasp": {
+  "group": "people",
+  "what": "people gasp in shock",
+  "loop": false,
+  "seconds": 0.774,
+  "files": [
+   "gasp_1.ogg",
+   "gasp_2.ogg",
+   "gasp_3.ogg",
+   "gasp_4.ogg"
+  ]
+ },
+ "cheer": {
+  "group": "people",
+  "what": "group of people cheering and clapping",
+  "loop": false,
+  "seconds": 2.137,
+  "files": [
+   "cheer_1.ogg",
+   "cheer_2.ogg",
+   "cheer_3.ogg",
+   "cheer_4.ogg"
+  ]
+ },
+ "cheer_big": {
+  "group": "people",
+  "what": "huge crowd roars and cheers",
+  "loop": false,
+  "seconds": 3.784,
+  "files": [
+   "cheer_big_1.ogg",
+   "cheer_big_2.ogg"
+  ]
+ },
+ "aah": {
+  "group": "people",
+  "what": "crowd goes ooh in amazement",
+  "loop": false,
+  "seconds": 1.611,
+  "files": [
+   "aah_1.ogg",
+   "aah_2.ogg"
+  ]
+ },
+ "scream": {
+  "group": "people",
+  "what": "person screams",
+  "loop": false,
+  "seconds": 1.186,
+  "files": [
+   "scream_1.ogg",
+   "scream_2.ogg",
+   "scream_3.ogg",
+   "scream_4.ogg",
+   "scream_5.ogg"
+  ]
+ },
+ "scream_fall": {
+  "group": "people",
+  "what": "girl screams while falling",
+  "loop": false,
+  "seconds": 1.715,
+  "files": [
+   "scream_fall_1.ogg",
+   "scream_fall_2.ogg",
+   "scream_fall_3.ogg"
+  ]
+ },
+ "breath_pant": {
+  "group": "people",
+  "what": "somebody out of breath",
+  "loop": false,
+  "seconds": 1.776,
+  "files": [
+   "breath_pant_1.ogg",
+   "breath_pant_2.ogg",
+   "breath_pant_3.ogg"
+  ]
+ },
+ "breath_in": {
+  "group": "people",
+  "what": "one sharp breath in",
+  "loop": false,
+  "seconds": 0.537,
+  "files": [
+   "breath_in_1.ogg",
+   "breath_in_2.ogg"
+  ]
+ },
+ "applause": {
+  "group": "people",
+  "what": "applause",
+  "loop": true,
+  "seconds": 6,
+  "files": [
+   "applause.ogg"
+  ]
+ },
+ "clap": {
+  "group": "people",
+  "what": "one person claps",
+  "loop": false,
+  "seconds": 1.4,
+  "files": [
+   "clap_1.ogg",
+   "clap_2.ogg"
+  ]
+ },
+ "whistle": {
+  "group": "people",
+  "what": "loud whistle with two fingers",
+  "loop": false,
+  "seconds": 0.998,
+  "files": [
+   "whistle_1.ogg",
+   "whistle_2.ogg"
+  ]
+ },
+ "camera": {
+  "group": "people",
+  "what": "phone camera shutter",
+  "loop": false,
+  "seconds": 0.1,
+  "files": [
+   "camera_1.ogg",
+   "camera_2.ogg",
+   "camera_3.ogg"
+  ]
+ },
+ "run_feet": {
+  "group": "people",
+  "what": "several people running on pavement",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "run_feet.ogg"
+  ]
+ },
+ "bird_song": {
+  "group": "people",
+  "what": "small bird sings",
+  "loop": false,
+  "seconds": 1.263,
+  "files": [
+   "bird_song_1.ogg",
+   "bird_song_2.ogg",
+   "bird_song_3.ogg",
+   "bird_song_4.ogg",
+   "bird_song_5.ogg"
+  ]
+ },
+ "gull": {
+  "group": "people",
+  "what": "seagull cries",
+  "loop": false,
+  "seconds": 1.842,
+  "files": [
+   "gull_1.ogg",
+   "gull_2.ogg",
+   "gull_3.ogg",
+   "gull_4.ogg"
+  ]
+ },
+ "pigeon": {
+  "group": "people",
+  "what": "pigeon coos",
+  "loop": false,
+  "seconds": 1.691,
+  "files": [
+   "pigeon_1.ogg",
+   "pigeon_2.ogg",
+   "pigeon_3.ogg",
+   "pigeon_4.ogg"
+  ]
+ },
+ "wings": {
+  "group": "people",
+  "what": "pigeons take off, wings flapping",
+  "loop": false,
+  "seconds": 1.064,
+  "files": [
+   "wings_1.ogg",
+   "wings_2.ogg",
+   "wings_3.ogg"
+  ]
+ },
+ "crow": {
+  "group": "people",
+  "what": "crow caws",
+  "loop": false,
+  "seconds": 1.659,
+  "files": [
+   "crow_1.ogg",
+   "crow_2.ogg"
+  ]
+ },
+ "owl": {
+  "group": "people",
+  "what": "owl hoots",
+  "loop": false,
+  "seconds": 2.967,
+  "files": [
+   "owl.ogg"
+  ]
+ },
+ "dog": {
+  "group": "people",
+  "what": "dog barks",
+  "loop": false,
+  "seconds": 1.395,
+  "files": [
+   "dog_1.ogg",
+   "dog_2.ogg",
+   "dog_3.ogg",
+   "dog_4.ogg"
+  ]
+ },
+ "cat": {
+  "group": "people",
+  "what": "cat meows",
+  "loop": false,
+  "seconds": 0.75,
+  "files": [
+   "cat_1.ogg",
+   "cat_2.ogg"
+  ]
+ },
+ "bed_skyscrapers": {
+  "group": "city",
+  "what": "busy downtown street between skyscrapers, traffic hum",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_skyscrapers.ogg"
+  ]
+ },
+ "bed_oldTown": {
+  "group": "city",
+  "what": "quiet old town street, distant voices",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_oldTown.ogg"
+  ]
+ },
+ "bed_nightMarket": {
+  "group": "city",
+  "what": "crowded night market, people talking, food sizzling",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_nightMarket.ogg"
+  ]
+ },
+ "bed_docks": {
+  "group": "city",
+  "what": "harbour, water lapping, distant machines",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_docks.ogg"
+  ]
+ },
+ "bed_river": {
+  "group": "city",
+  "what": "wide river flowing under a bridge",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_river.ogg"
+  ]
+ },
+ "bed_buildingSite": {
+  "group": "city",
+  "what": "building site with a generator and hammering far away",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_buildingSite.ogg"
+  ]
+ },
+ "bed_park": {
+  "group": "city",
+  "what": "park with leaves rustling in the wind",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_park.ogg"
+  ]
+ },
+ "bed_hillside": {
+  "group": "city",
+  "what": "quiet suburb with a light breeze",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "bed_hillside.ogg"
+  ]
+ },
+ "time_dawn": {
+  "group": "city",
+  "what": "birds singing at dawn",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "time_dawn.ogg"
+  ]
+ },
+ "time_day": {
+  "group": "city",
+  "what": "distant city noise in daytime",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "time_day.ogg"
+  ]
+ },
+ "time_dusk": {
+  "group": "city",
+  "what": "evening insects buzz",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "time_dusk.ogg"
+  ]
+ },
+ "time_night": {
+  "group": "city",
+  "what": "crickets at night",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "time_night.ogg"
+  ]
+ },
+ "rain": {
+  "group": "city",
+  "what": "steady rain on the street",
+  "loop": true,
+  "seconds": 9,
+  "files": [
+   "rain.ogg"
+  ]
+ },
+ "water_lap": {
+  "group": "city",
+  "what": "small waves lap against a wall",
+  "loop": true,
+  "seconds": 10,
+  "files": [
+   "water_lap.ogg"
+  ]
+ },
+ "water_rush": {
+  "group": "city",
+  "what": "water rushes and splashes",
+  "loop": true,
+  "seconds": 5,
+  "files": [
+   "water_rush.ogg"
+  ]
+ },
+ "fountain": {
+  "group": "city",
+  "what": "fountain splashing in a park",
+  "loop": true,
+  "seconds": 6,
+  "files": [
+   "fountain.ogg"
+  ]
+ },
+ "splash_small": {
+  "group": "city",
+  "what": "something small falls into water",
+  "loop": false,
+  "seconds": 0.558,
+  "files": [
+   "splash_small_1.ogg",
+   "splash_small_2.ogg",
+   "splash_small_3.ogg"
+  ]
+ },
+ "neon": {
+  "group": "city",
+  "what": "neon sign buzzes",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "neon.ogg"
+  ]
+ },
+ "sizzle": {
+  "group": "city",
+  "what": "food sizzling in a pan",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "sizzle.ogg"
+  ]
+ },
+ "grill_sizzle": {
+  "group": "city",
+  "what": "a grill sizzles for two seconds and dies down",
+  "loop": false,
+  "seconds": 2.385,
+  "files": [
+   "grill_sizzle.ogg"
+  ]
+ },
+ "crane_motor": {
+  "group": "city",
+  "what": "electric crane winch turning",
+  "loop": true,
+  "seconds": 4,
+  "files": [
+   "crane_motor.ogg"
+  ]
+ },
+ "far_hammer": {
+  "group": "city",
+  "what": "hammering on steel far away",
+  "loop": false,
+  "seconds": 2.606,
+  "files": [
+   "far_hammer_1.ogg",
+   "far_hammer_2.ogg"
+  ]
+ },
+ "drill": {
+  "group": "city",
+  "what": "jackhammer",
+  "loop": false,
+  "seconds": 2.353,
+  "files": [
+   "drill.ogg"
+  ]
+ },
+ "church_bell": {
+  "group": "city",
+  "what": "church bell",
+  "loop": false,
+  "seconds": 6.403,
+  "files": [
+   "church_bell.ogg"
+  ]
+ },
+ "fair_bells": {
+  "group": "city",
+  "what": "fairground ride bells",
+  "loop": false,
+  "seconds": 2.171,
+  "files": [
+   "fair_bells_1.ogg",
+   "fair_bells_2.ogg"
+  ]
+ },
+ "bike_bell": {
+  "group": "city",
+  "what": "bicycle bell",
+  "loop": false,
+  "seconds": 0.9,
+  "files": [
+   "bike_bell.ogg"
+  ]
+ },
+ "shutter": {
+  "group": "city",
+  "what": "metal shop shutter rolls down",
+  "loop": false,
+  "seconds": 1.521,
+  "files": [
+   "shutter.ogg"
+  ]
+ },
+ "phone_ring": {
+  "group": "screen",
+  "what": "phone ringtone",
+  "loop": true,
+  "seconds": 3,
+  "files": [
+   "phone_ring.wav"
+  ]
+ },
+ "phone_buzz": {
+  "group": "screen",
+  "what": "phone vibrates",
+  "loop": false,
+  "seconds": 0.71,
+  "files": [
+   "phone_buzz.ogg"
+  ]
+ },
+ "phone_pick": {
+  "group": "screen",
+  "what": "phone call is answered",
+  "loop": false,
+  "seconds": 0.34,
+  "files": [
+   "phone_pick.ogg"
+  ]
+ },
+ "phone_end": {
+  "group": "screen",
+  "what": "phone call ends",
+  "loop": false,
+  "seconds": 0.39,
+  "files": [
+   "phone_end.ogg"
+  ]
+ },
+ "phone_message": {
+  "group": "screen",
+  "what": "text message arrives",
+  "loop": false,
+  "seconds": 0.852,
+  "files": [
+   "phone_message.ogg"
+  ]
+ },
+ "menu_move": {
+  "group": "screen",
+  "what": "soft menu tick",
+  "loop": false,
+  "seconds": 0.09,
+  "files": [
+   "menu_move.ogg"
+  ]
+ },
+ "menu_pick": {
+  "group": "screen",
+  "what": "menu button pressed",
+  "loop": false,
+  "seconds": 0.355,
+  "files": [
+   "menu_pick.ogg"
+  ]
+ },
+ "menu_back": {
+  "group": "screen",
+  "what": "menu goes back",
+  "loop": false,
+  "seconds": 0.36,
+  "files": [
+   "menu_back.ogg"
+  ]
+ },
+ "menu_open": {
+  "group": "screen",
+  "what": "paper menu opens",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "menu_open.ogg"
+  ]
+ },
+ "menu_close": {
+  "group": "screen",
+  "what": "paper menu closes",
+  "loop": false,
+  "seconds": 0.43,
+  "files": [
+   "menu_close.ogg"
+  ]
+ },
+ "menu_no": {
+  "group": "screen",
+  "what": "this does not work",
+  "loop": false,
+  "seconds": 0.34,
+  "files": [
+   "menu_no.ogg"
+  ]
+ },
+ "key_hit": {
+  "group": "screen",
+  "what": "pressed in time, with a punch",
+  "loop": false,
+  "seconds": 0.686,
+  "files": [
+   "key_hit.ogg"
+  ]
+ },
+ "key_miss": {
+  "group": "screen",
+  "what": "too late, dull",
+  "loop": false,
+  "seconds": 0.35,
+  "files": [
+   "key_miss.ogg"
+  ]
+ },
+ "slow_in": {
+  "group": "screen",
+  "what": "soft whoosh as time slows down",
+  "loop": false,
+  "seconds": 1.15,
+  "files": [
+   "slow_in.ogg"
+  ]
+ },
+ "slow_blow": {
+  "group": "screen",
+  "what": "deep blow in slow motion with a long tail",
+  "loop": false,
+  "seconds": 2.529,
+  "files": [
+   "slow_blow.ogg"
+  ]
+ },
+ "slow_out": {
+  "group": "screen",
+  "what": "time catches up",
+  "loop": false,
+  "seconds": 0.34,
+  "files": [
+   "slow_out.ogg"
+  ]
+ },
+ "marker": {
+  "group": "screen",
+  "what": "something is happening nearby",
+  "loop": false,
+  "seconds": 0.802,
+  "files": [
+   "marker.ogg"
+  ]
+ },
+ "points": {
+  "group": "screen",
+  "what": "hero points earned",
+  "loop": false,
+  "seconds": 0.849,
+  "files": [
+   "points.ogg"
+  ]
+ },
+ "unlock": {
+  "group": "screen",
+  "what": "something new is unlocked",
+  "loop": false,
+  "seconds": 1.902,
+  "files": [
+   "unlock.ogg"
+  ]
+ },
+ "mission_start": {
+  "group": "screen",
+  "what": "a mission begins",
+  "loop": false,
+  "seconds": 1.951,
+  "files": [
+   "mission_start.ogg"
+  ]
+ },
+ "mission_done": {
+  "group": "screen",
+  "what": "a mission is won",
+  "loop": false,
+  "seconds": 2.359,
+  "files": [
+   "mission_done.ogg"
+  ]
+ },
+ "knocked_out": {
+  "group": "screen",
+  "what": "hearing fades after being knocked out",
+  "loop": false,
+  "seconds": 2.38,
+  "files": [
+   "knocked_out.ogg"
+  ]
+ },
+ "heartbeat": {
+  "group": "screen",
+  "what": "heartbeat",
+  "loop": true,
+  "seconds": 0.9,
+  "files": [
+   "heartbeat.wav"
+  ]
+ },
+ "piano_chord": {
+  "group": "wheels",
+  "what": "an upright piano is hit, all its notes at once",
+  "loop": false,
+  "seconds": 2.849,
+  "files": [
+   "piano_chord_1.ogg",
+   "piano_chord_2.ogg",
+   "piano_chord_3.ogg"
+  ]
+ },
+ "piano_jangle": {
+  "group": "wheels",
+  "what": "the piano goes over a curb, a few strings answer",
+  "loop": false,
+  "seconds": 1.55,
+  "files": [
+   "piano_jangle_1.ogg",
+   "piano_jangle_2.ogg",
+   "piano_jangle_3.ogg"
+  ]
+ },
+ "piano_breaks": {
+  "group": "wheels",
+  "what": "a piano goes to pieces, wood and wires",
+  "loop": false,
+  "seconds": 3.676,
+  "files": [
+   "piano_breaks.ogg"
+  ]
+ },
+ "cart_rattle": {
+  "group": "wheels",
+  "what": "small wheels over a joint, tin on tin",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "cart_rattle_1.ogg",
+   "cart_rattle_2.ogg",
+   "cart_rattle_3.ogg"
+  ]
+ },
+ "cart_crash": {
+  "group": "wheels",
+  "what": "a cart runs into something, pans and a lid fly",
+  "loop": false,
+  "seconds": 1.5,
+  "files": [
+   "cart_crash_1.ogg",
+   "cart_crash_2.ogg",
+   "cart_crash_3.ogg"
+  ]
+ },
+ "bus_door": {
+  "group": "wheels",
+  "what": "a folding door of a bus, air and rubber",
+  "loop": false,
+  "seconds": 0.7,
+  "files": [
+   "bus_door_1.ogg",
+   "bus_door_2.ogg"
+  ]
+ },
+ "car_stalls": {
+  "group": "wheels",
+  "what": "an engine coughs twice and dies",
+  "loop": false,
+  "seconds": 1.75,
+  "files": [
+   "car_stalls_1.ogg",
+   "car_stalls_2.ogg"
+  ]
+ },
+ "hook_squeals": {
+  "group": "wheels",
+  "what": "a rope runs over an iron hook that has never been oiled",
+  "loop": false,
+  "seconds": 1.3,
+  "files": [
+   "hook_squeals_1.ogg",
+   "hook_squeals_2.ogg"
+  ]
+ },
+ "wood_creaks": {
+  "group": "wheels",
+  "what": "a stack of crates leans a little further, boards and nails",
+  "loop": false,
+  "seconds": 1.47,
+  "files": [
+   "wood_creaks_1.ogg",
+   "wood_creaks_2.ogg",
+   "wood_creaks_3.ogg"
+  ]
+ },
+ "brake_lever": {
+  "group": "wheels",
+  "what": "the hand brake of an old car is pulled, tooth by tooth",
+  "loop": false,
+  "seconds": 0.622,
+  "files": [
+   "brake_lever.ogg"
+  ]
+ },
+ "strap_slaps": {
+  "group": "wheels",
+  "what": "the end of a strap slaps on tin and on the road",
+  "loop": false,
+  "seconds": 0.31,
+  "files": [
+   "strap_slaps_1.ogg",
+   "strap_slaps_2.ogg",
+   "strap_slaps_3.ogg"
+  ]
+ },
+ "fork_beep": {
+  "group": "wheels",
+  "what": "a small forklift backs up: one beep",
+  "loop": false,
+  "seconds": 0.34,
+  "files": [
+   "fork_beep.ogg"
+  ]
+ },
+ "piano_note": {
+  "group": "wheels",
+  "what": "one key of an old upright",
+  "loop": false,
+  "seconds": 1.96,
+  "files": [
+   "piano_note_1.ogg",
+   "piano_note_2.ogg",
+   "piano_note_3.ogg",
+   "piano_note_4.ogg",
+   "piano_note_5.ogg"
+  ]
+ },
+ "radio_tune": {
+  "group": "wheels",
+  "what": "a small radio on a barrel plays an easy tune",
+  "loop": true,
+  "seconds": 16,
+  "files": [
+   "radio_tune.ogg"
+  ]
+ },
+ "splat": {
+  "group": "things",
+  "what": "something soft and wet hits a wall",
+  "loop": false,
+  "seconds": 0.379,
+  "files": [
+   "splat_1.ogg",
+   "splat_2.ogg",
+   "splat_3.ogg"
+  ]
+ },
+ "ball_bounce": {
+  "group": "things",
+  "what": "a football bounces on the street",
+  "loop": false,
+  "seconds": 0.22,
+  "files": [
+   "ball_bounce_1.ogg",
+   "ball_bounce_2.ogg",
+   "ball_bounce_3.ogg"
+  ]
+ },
+ "bag_drop": {
+  "group": "things",
+  "what": "a full bag is dropped on the pavement",
+  "loop": false,
+  "seconds": 0.26,
+  "files": [
+   "bag_drop_1.ogg",
+   "bag_drop_2.ogg",
+   "bag_drop_3.ogg"
+  ]
+ },
+ "cloth_tear": {
+  "group": "things",
+  "what": "strong cloth tears open",
+  "loop": false,
+  "seconds": 0.651,
+  "files": [
+   "cloth_tear_1.ogg",
+   "cloth_tear_2.ogg"
+  ]
+ },
+ "paper_burst": {
+  "group": "things",
+  "what": "a cloud of banknotes flies up",
+  "loop": false,
+  "seconds": 1.369,
+  "files": [
+   "paper_burst_1.ogg",
+   "paper_burst_2.ogg"
+  ]
+ },
+ "paper_grab": {
+  "group": "things",
+  "what": "a hand snatches a banknote",
+  "loop": false,
+  "seconds": 0.279,
+  "files": [
+   "paper_grab_1.ogg",
+   "paper_grab_2.ogg",
+   "paper_grab_3.ogg"
+  ]
+ },
+ "umbrella_open": {
+  "group": "things",
+  "what": "an umbrella is opened, the cloth snaps tight",
+  "loop": false,
+  "seconds": 0.45,
+  "files": [
+   "umbrella_open_1.ogg",
+   "umbrella_open_2.ogg"
+  ]
+ },
+ "umbrella_creak": {
+  "group": "things",
+  "what": "the ribs of an umbrella creak in the wind",
+  "loop": false,
+  "seconds": 0.567,
+  "files": [
+   "umbrella_creak_1.ogg",
+   "umbrella_creak_2.ogg",
+   "umbrella_creak_3.ogg"
+  ]
+ },
+ "umbrella_turns": {
+  "group": "things",
+  "what": "an umbrella is blown inside out",
+  "loop": false,
+  "seconds": 0.7,
+  "files": [
+   "umbrella_turns_1.ogg",
+   "umbrella_turns_2.ogg"
+  ]
+ },
+ "laugh_crowd": {
+  "group": "things",
+  "what": "a group of people bursts out laughing",
+  "loop": false,
+  "seconds": 2.183,
+  "files": [
+   "laugh_crowd_1.ogg",
+   "laugh_crowd_2.ogg",
+   "laugh_crowd_3.ogg"
+  ]
+ },
+ "boo": {
+  "group": "things",
+  "what": "a crowd boos",
+  "loop": false,
+  "seconds": 2.189,
+  "files": [
+   "boo_1.ogg",
+   "boo_2.ogg"
+  ]
+ },
+ "post_bend": {
+  "group": "springs",
+  "what": "steel lamp post creaks while it is bent",
+  "loop": false,
+  "seconds": 1.054,
+  "files": [
+   "post_bend_1.ogg",
+   "post_bend_2.ogg",
+   "post_bend_3.ogg"
+  ]
+ },
+ "post_twang": {
+  "group": "springs",
+  "what": "bent steel post is let go, snaps back and trembles",
+  "loop": false,
+  "seconds": 1.998,
+  "files": [
+   "post_twang_1.ogg",
+   "post_twang_2.ogg"
+  ]
+ },
+ "net_bounce": {
+  "group": "springs",
+  "what": "somebody lands in a big springy net",
+  "loop": false,
+  "seconds": 0.41,
+  "files": [
+   "net_bounce_1.ogg",
+   "net_bounce_2.ogg",
+   "net_bounce_3.ogg"
+  ]
+ },
+ "net_throws": {
+  "group": "springs",
+  "what": "deep net shoots back up",
+  "loop": false,
+  "seconds": 1.06,
+  "files": [
+   "net_throws_1.ogg",
+   "net_throws_2.ogg"
+  ]
+ },
+ "shoe_scrape": {
+  "group": "springs",
+  "what": "rubber soles slip over asphalt",
+  "loop": false,
+  "seconds": 0.42,
+  "files": [
+   "shoe_scrape_1.ogg",
+   "shoe_scrape_2.ogg",
+   "shoe_scrape_3.ogg"
+  ]
+ },
+ "ledge_catch": {
+  "group": "struggle",
+  "what": "two hands slap onto the stone edge of a roof and hold",
+  "loop": false,
+  "seconds": 0.66,
+  "files": [
+   "ledge_catch_1.ogg",
+   "ledge_catch_2.ogg",
+   "ledge_catch_3.ogg"
+  ]
+ },
+ "ledge_slip": {
+  "group": "struggle",
+  "what": "fingers slide off a stone edge",
+  "loop": false,
+  "seconds": 0.688,
+  "files": [
+   "ledge_slip_1.ogg",
+   "ledge_slip_2.ogg",
+   "ledge_slip_3.ogg"
+  ]
+ },
+ "ledge_scrape": {
+  "group": "struggle",
+  "what": "shoes scrape on the wall of a house, looking for a hold",
+  "loop": false,
+  "seconds": 0.521,
+  "files": [
+   "ledge_scrape_1.ogg",
+   "ledge_scrape_2.ogg",
+   "ledge_scrape_3.ogg",
+   "ledge_scrape_4.ogg"
+  ]
+ },
+ "window_up": {
+  "group": "belongings",
+  "what": "an old sash window is pushed up",
+  "loop": false,
+  "seconds": 0.979,
+  "files": [
+   "window_up.ogg"
+  ]
+ },
+ "window_down": {
+  "group": "belongings",
+  "what": "a sash window comes down hard",
+  "loop": false,
+  "seconds": 1.163,
+  "files": [
+   "window_down.ogg"
+  ]
+ },
+ "guitar_crash": {
+  "group": "belongings",
+  "what": "a guitar hits the street and breaks, its strings ring",
+  "loop": false,
+  "seconds": 2.574,
+  "files": [
+   "guitar_crash_1.ogg",
+   "guitar_crash_2.ogg"
+  ]
+ },
+ "pan_clang": {
+  "group": "belongings",
+  "what": "a frying pan lands on the pavement",
+  "loop": false,
+  "seconds": 1.642,
+  "files": [
+   "pan_clang_1.ogg",
+   "pan_clang_2.ogg"
+  ]
+ },
+ "tv_burst": {
+  "group": "belongings",
+  "what": "an old television falls on the street and its tube bursts",
+  "loop": false,
+  "seconds": 1.324,
+  "files": [
+   "tv_burst.ogg"
+  ]
+ },
+ "zip": {
+  "group": "belongings",
+  "what": "a zip is opened in one pull",
+  "loop": false,
+  "seconds": 0.39,
+  "files": [
+   "zip_1.ogg",
+   "zip_2.ogg"
+  ]
+ },
+ "doorbell": {
+  "group": "belongings",
+  "what": "a doorbell, two notes",
+  "loop": false,
+  "seconds": 2.018,
+  "files": [
+   "doorbell.ogg"
+  ]
+ },
+ "tank_creak": {
+  "group": "big",
+  "what": "big wooden tank on a roof creaks and leans",
+  "loop": false,
+  "seconds": 1.789,
+  "files": [
+   "tank_creak_1.ogg",
+   "tank_creak_2.ogg",
+   "tank_creak_3.ogg"
+  ]
+ },
+ "tank_snap": {
+  "group": "big",
+  "what": "thick wooden leg of a water tank breaks",
+  "loop": false,
+  "seconds": 1.176,
+  "files": [
+   "tank_snap_1.ogg",
+   "tank_snap_2.ogg"
+  ]
+ },
+ "tank_burst": {
+  "group": "big",
+  "what": "water tank falls on a roof and bursts",
+  "loop": false,
+  "seconds": 2.678,
+  "files": [
+   "tank_burst.ogg"
+  ]
+ },
+ "water_down": {
+  "group": "big",
+  "what": "tons of water fall from a roof into the street",
+  "loop": false,
+  "seconds": 3.199,
+  "files": [
+   "water_down.ogg"
+  ]
+ },
+ "wave_runs": {
+  "group": "big",
+  "what": "wave of water rushes along a street",
+  "loop": false,
+  "seconds": 1.5,
+  "files": [
+   "wave_runs_1.ogg",
+   "wave_runs_2.ogg",
+   "wave_runs_3.ogg"
+  ]
+ },
+ "roof_bang": {
+  "group": "big",
+  "what": "fist or heel on the roof of a van",
+  "loop": false,
+  "seconds": 1.137,
+  "files": [
+   "roof_bang_1.ogg",
+   "roof_bang_2.ogg",
+   "roof_bang_3.ogg"
+  ]
+ },
+ "bridge_by": {
+  "group": "big",
+  "what": "low bridge rushes past right above",
+  "loop": false,
+  "seconds": 0.8,
+  "files": [
+   "bridge_by_1.ogg",
+   "bridge_by_2.ogg"
+  ]
+ },
+ "wind_howl": {
+  "group": "wind",
+  "what": "a gust howls between the houses and is past",
+  "loop": false,
+  "seconds": 2.594,
+  "files": [
+   "wind_howl_1.ogg",
+   "wind_howl_2.ogg"
+  ]
+ },
+ "soft_hop": {
+  "group": "wind",
+  "what": "a bouncy castle comes down on the street and throws itself up again",
+  "loop": false,
+  "seconds": 0.7,
+  "files": [
+   "soft_hop_1.ogg",
+   "soft_hop_2.ogg",
+   "soft_hop_3.ogg"
+  ]
+ },
+ "soft_leak": {
+  "group": "wind",
+  "what": "air goes out through a small hole, up and down",
+  "loop": false,
+  "seconds": 1.6,
+  "files": [
+   "soft_leak_1.ogg",
+   "soft_leak_2.ogg"
+  ]
+ },
+ "soft_rub": {
+  "group": "wind",
+  "what": "rubber squeaks along a house wall",
+  "loop": false,
+  "seconds": 0.9,
+  "files": [
+   "soft_rub_1.ogg",
+   "soft_rub_2.ogg",
+   "soft_rub_3.ogg"
+  ]
+ },
+ "soft_sigh": {
+  "group": "wind",
+  "what": "something as big as a house lies down with a long sigh",
+  "loop": false,
+  "seconds": 3.177,
+  "files": [
+   "soft_sigh.ogg"
+  ]
+ },
+ "soft_pegs": {
+  "group": "wind",
+  "what": "iron pegs come out of the ground, one after the other",
+  "loop": false,
+  "seconds": 1.468,
+  "files": [
+   "soft_pegs.ogg"
+  ]
+ },
+ "chute_opens": {
+  "group": "wind",
+  "what": "a parachute opens: a crack and a fat rustle",
+  "loop": false,
+  "seconds": 1.76,
+  "files": [
+   "chute_opens.ogg"
+  ]
+ },
+ "chute_rag": {
+  "group": "wind",
+  "what": "cloth flaps hard and does not open",
+  "loop": false,
+  "seconds": 2.186,
+  "files": [
+   "chute_rag.ogg"
+  ]
+ },
+ "chute_folds": {
+  "group": "wind",
+  "what": "the cloth of a parachute falls together",
+  "loop": false,
+  "seconds": 0.984,
+  "files": [
+   "chute_folds.ogg"
+  ]
+ },
+ "chute_lands": {
+  "group": "wind",
+  "what": "a heap of cloth and somebody in it come down",
+  "loop": false,
+  "seconds": 1.15,
+  "files": [
+   "chute_lands.ogg"
+  ]
+ },
+ "barge_scrapes": {
+  "group": "wind",
+  "what": "a steel hull along a stone quay",
+  "loop": false,
+  "seconds": 1.5,
+  "files": [
+   "barge_scrapes_1.ogg",
+   "barge_scrapes_2.ogg"
+  ]
+ },
+ "barge_hits": {
+  "group": "wind",
+  "what": "eight hundred tons lay themselves against a bridge",
+  "loop": false,
+  "seconds": 3.019,
+  "files": [
+   "barge_hits.ogg"
+  ]
+ },
+ "barge_wood": {
+  "group": "wind",
+  "what": "posts and planks give way, slowly",
+  "loop": false,
+  "seconds": 2.4,
+  "files": [
+   "barge_wood_1.ogg",
+   "barge_wood_2.ogg"
+  ]
+ },
+ "brass_band": {
+  "group": "wind",
+  "what": "a small brass band plays a march for a parade",
+  "loop": true,
+  "seconds": 17.28,
+  "files": [
+   "brass_band.ogg"
+  ]
+ },
+ "power_pop": {
+  "group": "streets",
+  "what": "a power box blows: a flat bang, blue sparks, and the hum of a street dies away",
+  "loop": false,
+  "seconds": 2.117,
+  "files": [
+   "power_pop.ogg"
+  ]
+ },
+ "power_spits": {
+  "group": "streets",
+  "what": "a broken power box spits a few sparks",
+  "loop": false,
+  "seconds": 0.378,
+  "files": [
+   "power_spits_1.ogg",
+   "power_spits_2.ogg",
+   "power_spits_3.ogg"
+  ]
+ },
+ "power_click": {
+  "group": "streets",
+  "what": "a heavy relay clicks and one lamp hums",
+  "loop": false,
+  "seconds": 0.884,
+  "files": [
+   "power_click_1.ogg",
+   "power_click_2.ogg",
+   "power_click_3.ogg"
+  ]
+ },
+ "power_back": {
+  "group": "streets",
+  "what": "the power comes back: a big switch, and a hum that rises",
+  "loop": false,
+  "seconds": 2.053,
+  "files": [
+   "power_back.ogg"
+  ]
+ },
+ "dent_pops": {
+  "group": "streets",
+  "what": "a dent jumps back out of thin metal, tonk",
+  "loop": false,
+  "seconds": 1.109,
+  "files": [
+   "dent_pops.ogg"
+  ]
+ },
+ "cone_knock": {
+  "group": "streets",
+  "what": "a plastic cone is hit and bounces",
+  "loop": false,
+  "seconds": 1.233,
+  "files": [
+   "cone_knock_1.ogg",
+   "cone_knock_2.ogg",
+   "cone_knock_3.ogg"
+  ]
+ },
+ "glass_sings": {
+  "group": "streets",
+  "what": "a big pane rings softly because something has passed it by a hair",
+  "loop": false,
+  "seconds": 2.306,
+  "files": [
+   "glass_sings_1.ogg",
+   "glass_sings_2.ogg"
+  ]
+ },
+ "truck_beeps": {
+  "group": "streets",
+  "what": "a truck beeps while it backs up, three times",
+  "loop": false,
+  "seconds": 3.034,
+  "files": [
+   "truck_beeps.ogg"
+  ]
+ },
+ "monitor_beep": {
+  "group": "streets",
+  "what": "one beep of a heart monitor",
+  "loop": false,
+  "seconds": 0.248,
+  "files": [
+   "monitor_beep.ogg"
+  ]
+ },
+ "monitor_flat": {
+  "group": "streets",
+  "what": "the long tone of a heart monitor",
+  "loop": false,
+  "seconds": 3.366,
+  "files": [
+   "monitor_flat.ogg"
+  ]
+ },
+ "cans": {
+  "group": "streets",
+  "what": "tin cans on strings hop over the road behind a car",
+  "loop": false,
+  "seconds": 1,
+  "files": [
+   "cans_1.ogg",
+   "cans_2.ogg",
+   "cans_3.ogg"
+  ]
+ },
+ "party": {
+  "group": "streets",
+  "what": "a cheerful tune out of a car radio with the doors open",
+  "loop": false,
+  "seconds": 4.019,
+  "files": [
+   "party.ogg"
+  ]
+ },
+ "house_creaks": {
+  "group": "streets",
+  "what": "a wooden house shifts on a truck, long and slow",
+  "loop": false,
+  "seconds": 2.271,
+  "files": [
+   "house_creaks_1.ogg",
+   "house_creaks_2.ogg"
+  ]
+ },
+ "dog_yaps": {
+  "group": "dogs",
+  "what": "a small dog yaps like mad",
+  "loop": false,
+  "seconds": 0.661,
+  "files": [
+   "dog_yaps_1.ogg",
+   "dog_yaps_2.ogg",
+   "dog_yaps_3.ogg",
+   "dog_yaps_4.ogg"
+  ]
+ },
+ "dog_deep": {
+  "group": "dogs",
+  "what": "a big dog barks",
+  "loop": false,
+  "seconds": 0.836,
+  "files": [
+   "dog_deep_1.ogg",
+   "dog_deep_2.ogg",
+   "dog_deep_3.ogg"
+  ]
+ },
+ "dog_growl": {
+  "group": "dogs",
+  "what": "a big dog growls",
+  "loop": false,
+  "seconds": 1.608,
+  "files": [
+   "dog_growl_1.ogg",
+   "dog_growl_2.ogg",
+   "dog_growl_3.ogg"
+  ]
+ },
+ "dog_whine": {
+  "group": "dogs",
+  "what": "a dog whines",
+  "loop": false,
+  "seconds": 0.919,
+  "files": [
+   "dog_whine_1.ogg",
+   "dog_whine_2.ogg",
+   "dog_whine_3.ogg"
+  ]
+ },
+ "dog_pant": {
+  "group": "dogs",
+  "what": "a happy dog pants",
+  "loop": false,
+  "seconds": 1.471,
+  "files": [
+   "dog_pant_1.ogg",
+   "dog_pant_2.ogg"
+  ]
+ },
+ "dog_tail": {
+  "group": "dogs",
+  "what": "a tail or a hind leg thumps on a wooden floor",
+  "loop": false,
+  "seconds": 0.14,
+  "files": [
+   "dog_tail_1.ogg",
+   "dog_tail_2.ogg",
+   "dog_tail_3.ogg",
+   "dog_tail_4.ogg"
+  ]
+ },
+ "dog_tags": {
+  "group": "dogs",
+  "what": "the tags on a dog's collar",
+  "loop": false,
+  "seconds": 0.6,
+  "files": [
+   "dog_tags_1.ogg",
+   "dog_tags_2.ogg",
+   "dog_tags_3.ogg"
+  ]
+ },
+ "dog_lick": {
+  "group": "dogs",
+  "what": "a dog licks somebody",
+  "loop": false,
+  "seconds": 0.568,
+  "files": [
+   "dog_lick_1.ogg",
+   "dog_lick_2.ogg",
+   "dog_lick_3.ogg"
+  ]
+ },
+ "cat_purr": {
+  "group": "dogs",
+  "what": "a cat purrs",
+  "loop": false,
+  "seconds": 1.9,
+  "files": [
+   "cat_purr_1.ogg",
+   "cat_purr_2.ogg"
+  ]
+ },
+ "dog_shakes": {
+  "group": "dogs",
+  "what": "a wet dog shakes itself",
+  "loop": false,
+  "seconds": 1.238,
+  "files": [
+   "dog_shakes_1.ogg",
+   "dog_shakes_2.ogg"
+  ]
+ },
+ "leash_tight": {
+  "group": "dogs",
+  "what": "a leash snaps tight",
+  "loop": false,
+  "seconds": 0.304,
+  "files": [
+   "leash_tight_1.ogg",
+   "leash_tight_2.ogg",
+   "leash_tight_3.ogg"
+  ]
+ },
+ "stick_wet": {
+  "group": "dogs",
+  "what": "a wet stick falls on shoes",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "stick_wet_1.ogg",
+   "stick_wet_2.ogg",
+   "stick_wet_3.ogg"
+  ]
+ },
+ "ball_kick": {
+  "group": "dogs",
+  "what": "a foot kicks a football",
+  "loop": false,
+  "seconds": 0.2,
+  "files": [
+   "ball_kick_1.ogg",
+   "ball_kick_2.ogg",
+   "ball_kick_3.ogg"
+  ]
+ },
+ "table_scrape": {
+  "group": "dogs",
+  "what": "a metal table is dragged over stone",
+  "loop": false,
+  "seconds": 0.57,
+  "files": [
+   "table_scrape_1.ogg",
+   "table_scrape_2.ogg",
+   "table_scrape_3.ogg",
+   "table_scrape_4.ogg"
+  ]
+ },
+ "table_clang": {
+  "group": "dogs",
+  "what": "a metal table rings against a post",
+  "loop": false,
+  "seconds": 1.295,
+  "files": [
+   "table_clang_1.ogg",
+   "table_clang_2.ogg",
+   "table_clang_3.ogg"
+  ]
+ },
+ "balloon_bursts": {
+  "group": "dogs",
+  "what": "a water balloon bursts on somebody",
+  "loop": false,
+  "seconds": 0.701,
+  "files": [
+   "balloon_bursts_1.ogg",
+   "balloon_bursts_2.ogg",
+   "balloon_bursts_3.ogg",
+   "balloon_bursts_4.ogg"
+  ]
+ },
+ "balloon_fills": {
+  "group": "dogs",
+  "what": "a balloon is filled at a tap",
+  "loop": false,
+  "seconds": 1.487,
+  "files": [
+   "balloon_fills_1.ogg",
+   "balloon_fills_2.ogg"
+  ]
+ },
+ "kids_giggle": {
+  "group": "dogs",
+  "what": "three children giggle and try to be quiet",
+  "loop": false,
+  "seconds": 2.035,
+  "files": [
+   "kids_giggle_1.ogg",
+   "kids_giggle_2.ogg",
+   "kids_giggle_3.ogg",
+   "kids_giggle_4.ogg",
+   "kids_giggle_5.ogg"
+  ]
+ },
+ "kids_cheer": {
+  "group": "dogs",
+  "what": "three children shout for joy",
+  "loop": false,
+  "seconds": 1.104,
+  "files": [
+   "kids_cheer_1.ogg",
+   "kids_cheer_2.ogg",
+   "kids_cheer_3.ogg"
+  ]
+ },
+ "men_roar": {
+  "group": "dogs",
+  "what": "six men roar for a goal",
+  "loop": false,
+  "seconds": 1.563,
+  "files": [
+   "men_roar_1.ogg",
+   "men_roar_2.ogg",
+   "men_roar_3.ogg"
+  ]
+ },
+ "door_fists": {
+  "group": "dogs",
+  "what": "fists on a metal door",
+  "loop": false,
+  "seconds": 1.2,
+  "files": [
+   "door_fists_1.ogg",
+   "door_fists_2.ogg",
+   "door_fists_3.ogg"
+  ]
+ },
+ "grass_fall": {
+  "group": "dogs",
+  "what": "somebody heavy falls on grass",
+  "loop": false,
+  "seconds": 0.3,
+  "files": [
+   "grass_fall_1.ogg",
+   "grass_fall_2.ogg",
+   "grass_fall_3.ogg"
+  ]
+ },
+ "grass_slide": {
+  "group": "dogs",
+  "what": "somebody slides over grass",
+  "loop": false,
+  "seconds": 0.704,
+  "files": [
+   "grass_slide_1.ogg",
+   "grass_slide_2.ogg"
+  ]
+ },
+ "tow_beep": {
+  "group": "owned",
+  "what": "truck reversing beeper",
+  "loop": false,
+  "seconds": 0.46,
+  "files": [
+   "tow_beep.ogg"
+  ]
+ },
+ "tow_winch": {
+  "group": "owned",
+  "what": "electric winch pulls a cable in",
+  "loop": false,
+  "seconds": 0.949,
+  "files": [
+   "tow_winch_1.ogg",
+   "tow_winch_2.ogg"
+  ]
+ },
+ "tow_chain": {
+  "group": "owned",
+  "what": "steel chain and hook",
+  "loop": false,
+  "seconds": 0.885,
+  "files": [
+   "tow_chain_1.ogg",
+   "tow_chain_2.ogg"
+  ]
+ },
+ "tow_diesel": {
+  "group": "owned",
+  "what": "heavy diesel truck pulls away in low gear",
+  "loop": false,
+  "seconds": 2.504,
+  "files": [
+   "tow_diesel.ogg"
+  ]
+ },
+ "tow_idle": {
+  "group": "owned",
+  "what": "heavy diesel truck idling",
+  "loop": false,
+  "seconds": 1.497,
+  "files": [
+   "tow_idle_1.ogg",
+   "tow_idle_2.ogg"
+  ]
+ },
+ "starter_dead": {
+  "group": "owned",
+  "what": "car starter turns and the engine does not catch",
+  "loop": false,
+  "seconds": 1.74,
+  "files": [
+   "starter_dead_1.ogg",
+   "starter_dead_2.ogg"
+  ]
+ },
+ "engine_coughs": {
+  "group": "owned",
+  "what": "car engine coughs and dies",
+  "loop": false,
+  "seconds": 1.802,
+  "files": [
+   "engine_coughs_1.ogg",
+   "engine_coughs_2.ogg"
+  ]
+ },
+ "engine_catches": {
+  "group": "owned",
+  "what": "car engine catches with a bang from the exhaust",
+  "loop": false,
+  "seconds": 2.03,
+  "files": [
+   "engine_catches.ogg"
+  ]
+ },
+ "steam_out": {
+  "group": "owned",
+  "what": "steam hisses out of a hot engine",
+  "loop": false,
+  "seconds": 1.444,
+  "files": [
+   "steam_out_1.ogg",
+   "steam_out_2.ogg"
+  ]
+ },
+ "bike_falls": {
+  "group": "owned",
+  "what": "motorcycle falls over on asphalt",
+  "loop": false,
+  "seconds": 0.632,
+  "files": [
+   "bike_falls_1.ogg",
+   "bike_falls_2.ogg",
+   "bike_falls_3.ogg",
+   "bike_falls_4.ogg"
+  ]
+ },
+ "mirror_breaks": {
+  "group": "owned",
+  "what": "small mirror breaks",
+  "loop": false,
+  "seconds": 0.62,
+  "files": [
+   "mirror_breaks_1.ogg",
+   "mirror_breaks_2.ogg"
+  ]
+ },
+ "bikes_off": {
+  "group": "owned",
+  "what": "several motorcycles start and ride away one after another",
+  "loop": false,
+  "seconds": 5.329,
+  "files": [
+   "bikes_off.ogg"
+  ]
+ },
+ "water_gulps": {
+  "group": "wet",
+  "what": "a big hulk goes down: its air comes up in gulps",
+  "loop": false,
+  "seconds": 1.6,
+  "files": [
+   "water_gulps_1.ogg",
+   "water_gulps_2.ogg",
+   "water_gulps_3.ogg"
+  ]
+ },
+ "cement_sinks": {
+  "group": "wet",
+  "what": "a foot goes down into wet cement",
+  "loop": false,
+  "seconds": 0.334,
+  "files": [
+   "cement_sinks_1.ogg",
+   "cement_sinks_2.ogg"
+  ]
+ },
+ "cement_pop": {
+  "group": "wet",
+  "what": "a foot comes out of wet cement with a pop",
+  "loop": false,
+  "seconds": 0.574,
+  "files": [
+   "cement_pop_1.ogg",
+   "cement_pop_2.ogg"
+  ]
+ },
+ "cement_tug": {
+  "group": "wet",
+  "what": "a boot that does not come out",
+  "loop": false,
+  "seconds": 0.409,
+  "files": [
+   "cement_tug_1.ogg",
+   "cement_tug_2.ogg"
+  ]
+ },
+ "cement_slaps": {
+  "group": "wet",
+  "what": "thick cement falls on the road",
+  "loop": false,
+  "seconds": 0.481,
+  "files": [
+   "cement_slaps_1.ogg",
+   "cement_slaps_2.ogg",
+   "cement_slaps_3.ogg"
+  ]
+ },
+ "drum_turns": {
+  "group": "wet",
+  "what": "a drum full of cement turns over",
+  "loop": false,
+  "seconds": 1.15,
+  "files": [
+   "drum_turns_1.ogg",
+   "drum_turns_2.ogg"
+  ]
+ },
+ "pipe_breaks": {
+  "group": "wet",
+  "what": "a pipe bursts under the road, dull, then a rush",
+  "loop": false,
+  "seconds": 1.7,
+  "files": [
+   "pipe_breaks.ogg"
+  ]
+ },
+ "pipe_coughs": {
+  "group": "wet",
+  "what": "the water coughs twice and is gone",
+  "loop": false,
+  "seconds": 1.25,
+  "files": [
+   "pipe_coughs.ogg"
+  ]
+ },
+ "cellar_low": {
+  "group": "wet",
+  "what": "water runs into a cellar",
+  "loop": false,
+  "seconds": 0.95,
+  "files": [
+   "cellar_low_1.ogg",
+   "cellar_low_2.ogg"
+  ]
+ },
+ "cellar_mid": {
+  "group": "wet",
+  "what": "the cellar is half full",
+  "loop": false,
+  "seconds": 0.95,
+  "files": [
+   "cellar_mid_1.ogg",
+   "cellar_mid_2.ogg"
+  ]
+ },
+ "cellar_high": {
+  "group": "wet",
+  "what": "the cellar is nearly full",
+  "loop": false,
+  "seconds": 0.95,
+  "files": [
+   "cellar_high_1.ogg",
+   "cellar_high_2.ogg"
+  ]
+ },
+ "knock_steel": {
+  "group": "wet",
+  "what": "a fist from below on a steel door",
+  "loop": false,
+  "seconds": 0.93,
+  "files": [
+   "knock_steel_1.ogg",
+   "knock_steel_2.ogg"
+  ]
+ },
+ "hammer_stone": {
+  "group": "wet",
+  "what": "a hammer breaks hard cement",
+  "loop": false,
+  "seconds": 0.547,
+  "files": [
+   "hammer_stone_1.ogg",
+   "hammer_stone_2.ogg",
+   "hammer_stone_3.ogg"
+  ]
+ },
+ "brush_strokes": {
+  "group": "wet",
+  "what": "a brush goes up and down on a wall",
+  "loop": false,
+  "seconds": 0.78,
+  "files": [
+   "brush_strokes_1.ogg",
+   "brush_strokes_2.ogg"
+  ]
+ },
+ "spray_can": {
+  "group": "wet",
+  "what": "paint out of a can",
+  "loop": false,
+  "seconds": 0.85,
+  "files": [
+   "spray_can_1.ogg",
+   "spray_can_2.ogg"
+  ]
+ },
+ "spray_rattle": {
+  "group": "wet",
+  "what": "the ball in a spray can",
+  "loop": false,
+  "seconds": 0.608,
+  "files": [
+   "spray_rattle_1.ogg",
+   "spray_rattle_2.ogg"
+  ]
+ },
+ "wipers_thick": {
+  "group": "wet",
+  "what": "wipers on something thick",
+  "loop": false,
+  "seconds": 0.8,
+  "files": [
+   "wipers_thick_1.ogg",
+   "wipers_thick_2.ogg"
+  ]
+ },
+ "ladder_falls": {
+  "group": "wet",
+  "what": "a ladder slides along a wall and falls on the pavement",
+  "loop": false,
+  "seconds": 1.23,
+  "files": [
+   "ladder_falls.ogg"
+  ]
+ },
+ "trumpet_bad": {
+  "group": "high",
+  "what": "somebody plays Happy Birthday on a trumpet he bought today",
+  "loop": false,
+  "seconds": 4.376,
+  "files": [
+   "trumpet_bad_1.ogg",
+   "trumpet_bad_2.ogg"
+  ]
+ },
+ "trumpet_good": {
+  "group": "high",
+  "what": "the same song, and by now it is one",
+  "loop": false,
+  "seconds": 3.603,
+  "files": [
+   "trumpet_good.ogg"
+  ]
+ },
+ "glass_hands": {
+  "group": "high",
+  "what": "flat hands on a shop window, from inside",
+  "loop": false,
+  "seconds": 0.46,
+  "files": [
+   "glass_hands_1.ogg",
+   "glass_hands_2.ogg",
+   "glass_hands_3.ogg"
+  ]
+ },
+ "knock_hollow": {
+  "group": "high",
+  "what": "knuckles on a box of thin plastic with somebody in it",
+  "loop": false,
+  "seconds": 0.583,
+  "files": [
+   "knock_hollow_1.ogg",
+   "knock_hollow_2.ogg",
+   "knock_hollow_3.ogg"
+  ]
+ },
+ "plastic_door": {
+  "group": "high",
+  "what": "a light plastic door flaps shut and swings open again",
+  "loop": false,
+  "seconds": 0.4,
+  "files": [
+   "plastic_door_1.ogg",
+   "plastic_door_2.ogg",
+   "plastic_door_3.ogg"
+  ]
+ },
+ "broom_hits": {
+  "group": "high",
+  "what": "a broom comes down on a bare back",
+  "loop": false,
+  "seconds": 0.2,
+  "files": [
+   "broom_hits_1.ogg",
+   "broom_hits_2.ogg",
+   "broom_hits_3.ogg"
+  ]
+ },
+ "flag_cloth": {
+  "group": "high",
+  "what": "a big flag goes round over somebody",
+  "loop": false,
+  "seconds": 1.048,
+  "files": [
+   "flag_cloth_1.ogg",
+   "flag_cloth_2.ogg",
+   "flag_cloth_3.ogg"
+  ]
+ },
+ "coins": {
+  "group": "crowds",
+  "what": "coins fall on coins",
+  "loop": false,
+  "seconds": 0.5,
+  "files": [
+   "coins_1.ogg",
+   "coins_2.ogg",
+   "coins_3.ogg",
+   "coins_4.ogg"
+  ]
+ },
+ "cups_slide": {
+  "group": "crowds",
+  "what": "a plastic cup is pushed over cardboard",
+  "loop": false,
+  "seconds": 0.313,
+  "files": [
+   "cups_slide_1.ogg",
+   "cups_slide_2.ogg",
+   "cups_slide_3.ogg",
+   "cups_slide_4.ogg"
+  ]
+ },
+ "cup_down": {
+  "group": "crowds",
+  "what": "a cup is put down on a box",
+  "loop": false,
+  "seconds": 0.18,
+  "files": [
+   "cup_down_1.ogg",
+   "cup_down_2.ogg",
+   "cup_down_3.ogg"
+  ]
+ },
+ "box_folds": {
+  "group": "crowds",
+  "what": "a cardboard box gives way",
+  "loop": false,
+  "seconds": 0.488,
+  "files": [
+   "box_folds_1.ogg",
+   "box_folds_2.ogg"
+  ]
+ },
+ "foam_hit": {
+  "group": "crowds",
+  "what": "two people in foam run into each other",
+  "loop": false,
+  "seconds": 0.28,
+  "files": [
+   "foam_hit_1.ogg",
+   "foam_hit_2.ogg",
+   "foam_hit_3.ogg",
+   "foam_hit_4.ogg"
+  ]
+ },
+ "squeak": {
+  "group": "crowds",
+  "what": "rubber on rubber",
+  "loop": false,
+  "seconds": 0.23,
+  "files": [
+   "squeak_1.ogg",
+   "squeak_2.ogg",
+   "squeak_3.ogg",
+   "squeak_4.ogg",
+   "squeak_5.ogg"
+  ]
+ },
+ "rope_strains": {
+  "group": "crowds",
+  "what": "a thick rope is pulled tight round somebody",
+  "loop": false,
+  "seconds": 0.8,
+  "files": [
+   "rope_strains_1.ogg",
+   "rope_strains_2.ogg",
+   "rope_strains_3.ogg"
+  ]
+ },
+ "heels": {
+  "group": "crowds",
+  "what": "twenty pairs of shoes come down together",
+  "loop": false,
+  "seconds": 0.12,
+  "files": [
+   "heels_1.ogg",
+   "heels_2.ogg",
+   "heels_3.ogg"
+  ]
+ },
+ "speaker_dies": {
+  "group": "crowds",
+  "what": "a speaker gives up with a squeak",
+  "loop": false,
+  "seconds": 0.55,
+  "files": [
+   "speaker_dies.ogg"
+  ]
+ },
+ "street_beat": {
+  "group": "crowds",
+  "what": "dance music out of a big speaker",
+  "loop": true,
+  "seconds": 38.4,
+  "files": [
+   "street_beat.ogg"
+  ]
+ },
+ "street_brass": {
+  "group": "crowds",
+  "what": "the other song out of the same speaker, with brass",
+  "loop": true,
+  "seconds": 38.4,
+  "files": [
+   "street_brass.ogg"
+  ]
+ },
+ "street_waltz": {
+  "group": "crowds",
+  "what": "a slow waltz for two",
+  "loop": true,
+  "seconds": 43.2,
+  "files": [
+   "street_waltz.ogg"
+  ]
+ },
+ "balloon_whizz": {
+  "group": "mascots",
+  "what": "a big balloon flies about until it is empty",
+  "loop": false,
+  "seconds": 5.2,
+  "files": [
+   "balloon_whizz_1.ogg",
+   "balloon_whizz_2.ogg",
+   "balloon_whizz_3.ogg"
+  ]
+ },
+ "air_pumps": {
+  "group": "mascots",
+  "what": "a small fan fills a suit with air",
+  "loop": false,
+  "seconds": 2.3,
+  "files": [
+   "air_pumps.ogg"
+  ]
+ },
+ "taco_shuts": {
+  "group": "mascots",
+  "what": "a big shell of foam and cardboard shuts",
+  "loop": false,
+  "seconds": 0.26,
+  "files": [
+   "taco_shuts_1.ogg",
+   "taco_shuts_2.ogg",
+   "taco_shuts_3.ogg"
+  ]
+ },
+ "mustard_squirts": {
+  "group": "mascots",
+  "what": "a soft bottle is pressed hard",
+  "loop": false,
+  "seconds": 0.42,
+  "files": [
+   "mustard_squirts_1.ogg",
+   "mustard_squirts_2.ogg",
+   "mustard_squirts_3.ogg",
+   "mustard_squirts_4.ogg"
+  ]
+ },
+ "mustard_hits": {
+  "group": "mascots",
+  "what": "a spoonful of mustard in a face",
+  "loop": false,
+  "seconds": 0.35,
+  "files": [
+   "mustard_hits_1.ogg",
+   "mustard_hits_2.ogg",
+   "mustard_hits_3.ogg"
+  ]
+ },
+ "cork_pop": {
+  "group": "mascots",
+  "what": "somebody comes out of a hole he was stuck in",
+  "loop": false,
+  "seconds": 0.55,
+  "files": [
+   "cork_pop_1.ogg",
+   "cork_pop_2.ogg",
+   "cork_pop_3.ogg"
+  ]
+ },
+ "zipper_stuck": {
+  "group": "mascots",
+  "what": "a zipper that goes two teeth and no further",
+  "loop": false,
+  "seconds": 0.595,
+  "files": [
+   "zipper_stuck_1.ogg",
+   "zipper_stuck_2.ogg",
+   "zipper_stuck_3.ogg"
+  ]
+ },
+ "zipper_opens": {
+  "group": "mascots",
+  "what": "and then all of it at once",
+  "loop": false,
+  "seconds": 0.573,
+  "files": [
+   "zipper_opens.ogg"
+  ]
+ },
+ "fans_song": {
+  "group": "groups",
+  "what": "forty fans sing, hoarse and happy",
+  "loop": false,
+  "seconds": 7.634,
+  "files": [
+   "fans_song_1.ogg",
+   "fans_song_2.ogg"
+  ]
+ },
+ "fans_song_two": {
+  "group": "groups",
+  "what": "the others sing their one song",
+  "loop": false,
+  "seconds": 7.493,
+  "files": [
+   "fans_song_two_1.ogg",
+   "fans_song_two_2.ogg"
+  ]
+ },
+ "fans_name": {
+  "group": "groups",
+  "what": "fans sing two notes, and three claps",
+  "loop": false,
+  "seconds": 6.887,
+  "files": [
+   "fans_name_1.ogg",
+   "fans_name_2.ogg"
+  ]
+ },
+ "kids_sing": {
+  "group": "groups",
+  "what": "ten small children sing without words",
+  "loop": false,
+  "seconds": 7.386,
+  "files": [
+   "kids_sing_1.ogg",
+   "kids_sing_2.ogg"
+  ]
+ },
+ "kids_ooh": {
+  "group": "groups",
+  "what": "a class sees something wonderful",
+  "loop": false,
+  "seconds": 1.658,
+  "files": [
+   "kids_ooh_1.ogg",
+   "kids_ooh_2.ogg",
+   "kids_ooh_3.ogg"
+  ]
+ },
+ "kids_ben": {
+  "group": "groups",
+  "what": "nine children call one name",
+  "loop": false,
+  "seconds": 1.26,
+  "files": [
+   "kids_ben_1.ogg",
+   "kids_ben_2.ogg"
+  ]
+ },
+ "kids_joy": {
+  "group": "groups",
+  "what": "a class screams with joy",
+  "loop": false,
+  "seconds": 1.6,
+  "files": [
+   "kids_joy_1.ogg",
+   "kids_joy_2.ogg",
+   "kids_joy_3.ogg"
+  ]
+ },
+ "fans_groan": {
+  "group": "groups",
+  "what": "twenty people see the ball go past the post",
+  "loop": false,
+  "seconds": 2.026,
+  "files": [
+   "fans_groan_1.ogg",
+   "fans_groan_2.ogg",
+   "fans_groan_3.ogg"
+  ]
+ },
+ "chain_falls": {
+  "group": "groups",
+  "what": "a heavy chain falls on stone",
+  "loop": false,
+  "seconds": 1.154,
+  "files": [
+   "chain_falls_1.ogg",
+   "chain_falls_2.ogg"
+  ]
+ },
+ "balloon_pop": {
+  "group": "groups",
+  "what": "a balloon bursts",
+  "loop": false,
+  "seconds": 0.153,
+  "files": [
+   "balloon_pop_1.ogg",
+   "balloon_pop_2.ogg"
+  ]
+ }
+}

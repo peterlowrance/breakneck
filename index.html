@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="x-app-id" content="emergent-gameplay" />
+    <script>if (!/[?&](quick|sound|look)\b/.test(location.search)) document.head.insertAdjacentHTML('beforeend', "<link rel=\"modulepreload\" crossorigin href=\"./assets/app-DNpa2Rhv.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/build-BGC2cUVl.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/build-DxOWlhqp.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/clock-Dz_HXSVL.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/places-DQKeflmh.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/scenery-7wmYfDxT.js\"><link rel=\"modulepreload\" crossorigin href=\"./assets/voice-AL9Z7M4w.js\"><link rel=\"preload\" as=\"image\" crossorigin href=\"./assets/brick-B3HtGWhe.webp\"><link rel=\"preload\" as=\"fetch\" fetchpriority=\"low\" crossorigin href=\"./assets/murals-89sT_ewX.ktx2\"><link rel=\"preload\" as=\"image\" crossorigin href=\"./assets/pictures-CYHrOnz1.webp\"><link rel=\"preload\" as=\"fetch\" fetchpriority=\"low\" crossorigin href=\"./assets/signs-Bbvds5X3.ktx2\"><link rel=\"preload\" as=\"image\" crossorigin href=\"./assets/sprites-DRhx53M1.webp\">")</script>
+    <script>
+      // This must run even if the entry module itself is missing.
+      let failed = false
+      function missing() {
+        if (failed || window.__gameReady) return
+        failed = true
+        try {
+          if (!sessionStorage.getItem('breakneck.afresh')) {
+            sessionStorage.setItem('breakneck.afresh', '1')
+            location.reload()
+            return
+          }
+        } catch {}
+        const words = document.querySelector('.loading p') || document.getElementById('opening')
+        words.dataset.failed = ''
+        words.hidden = false
+        words.textContent = 'Something is missing. Reload the page.'
+      }
+      addEventListener('error', e => { if (e.target instanceof HTMLScriptElement) missing() }, true)
+      addEventListener('vite:preloadError', missing)
+    </script>
+    <title>Breakneck</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1631; }
+      canvas { display: block; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-MYlEpV6J.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/parts-BpHNM3_d.js">
+    <link rel="modulepreload" crossorigin href="./assets/build-BGC2cUVl.js">
+    <link rel="modulepreload" crossorigin href="./assets/loading-C4TI6FiL.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-HclGiUj8.js">
+    <link rel="stylesheet" crossorigin href="./assets/loading-DMF19ysT.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="opening" hidden style="color:#fff1d6;font:600 1.2em system-ui;padding:6vw"></div>
+    <div id="hud"></div>
+  </body>
+</html>

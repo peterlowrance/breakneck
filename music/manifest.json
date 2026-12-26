@@ -1,0 +1,187 @@
+{
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "bars": 32,
+ "seconds": 76.8,
+ "sets": {
+  "dawn": {
+   "layers": {
+    "keys": {
+     "file": "dawn-keys.ogg"
+    },
+    "bass": {
+     "file": "dawn-bass.ogg"
+    },
+    "drums": {
+     "file": "dawn-drums.ogg"
+    },
+    "synth": {
+     "file": "dawn-synth.ogg"
+    },
+    "orchestra": {
+     "file": "dawn-orchestra.ogg"
+    },
+    "fight": {
+     "file": "dawn-fight.ogg"
+    },
+    "theme": {
+     "file": "dawn-theme.ogg"
+    }
+   }
+  },
+  "day": {
+   "layers": {
+    "keys": {
+     "file": "day-keys.ogg"
+    },
+    "bass": {
+     "file": "day-bass.ogg"
+    },
+    "drums": {
+     "file": "day-drums.ogg"
+    },
+    "synth": {
+     "file": "day-synth.ogg"
+    },
+    "orchestra": {
+     "file": "day-orchestra.ogg"
+    },
+    "fight": {
+     "file": "day-fight.ogg"
+    },
+    "theme": {
+     "file": "day-theme.ogg"
+    }
+   }
+  },
+  "dusk": {
+   "layers": {
+    "keys": {
+     "file": "dusk-keys.ogg"
+    },
+    "bass": {
+     "file": "dusk-bass.ogg"
+    },
+    "drums": {
+     "file": "dusk-drums.ogg"
+    },
+    "synth": {
+     "file": "dusk-synth.ogg"
+    },
+    "orchestra": {
+     "file": "dusk-orchestra.ogg"
+    },
+    "fight": {
+     "file": "dusk-fight.ogg"
+    },
+    "theme": {
+     "file": "dusk-theme.ogg"
+    }
+   }
+  },
+  "night": {
+   "layers": {
+    "keys": {
+     "file": "night-keys.ogg"
+    },
+    "bass": {
+     "file": "night-bass.ogg"
+    },
+    "drums": {
+     "file": "night-drums.ogg"
+    },
+    "synth": {
+     "file": "night-synth.ogg"
+    },
+    "orchestra": {
+     "file": "night-orchestra.ogg"
+    },
+    "fight": {
+     "file": "night-fight.ogg"
+    },
+    "theme": {
+     "file": "night-theme.ogg"
+    }
+   }
+  },
+  "mission": {
+   "layers": {
+    "keys": {
+     "file": "mission-keys.ogg"
+    },
+    "bass": {
+     "file": "mission-bass.ogg"
+    },
+    "drums": {
+     "file": "mission-drums.ogg"
+    },
+    "synth": {
+     "file": "mission-synth.ogg"
+    },
+    "orchestra": {
+     "file": "mission-orchestra.ogg"
+    },
+    "fight": {
+     "file": "mission-fight.ogg"
+    },
+    "theme": {
+     "file": "mission-theme.ogg"
+    }
+   }
+  },
+  "jackknife": {
+   "layers": {
+    "keys": {
+     "file": "jackknife-keys.ogg"
+    },
+    "bass": {
+     "file": "jackknife-bass.ogg"
+    },
+    "drums": {
+     "file": "jackknife-drums.ogg"
+    },
+    "orchestra": {
+     "file": "jackknife-orchestra.ogg"
+    },
+    "theme": {
+     "file": "jackknife-theme.ogg"
+    }
+   }
+  },
+  "title": {
+   "layers": {
+    "keys": {
+     "file": "title-keys.ogg"
+    },
+    "bass": {
+     "file": "title-bass.ogg"
+    },
+    "drums": {
+     "file": "title-drums.ogg"
+    },
+    "orchestra": {
+     "file": "title-orchestra.ogg"
+    }
+   }
+  },
+  "end": {
+   "layers": {
+    "keys": {
+     "file": "end-keys.ogg"
+    },
+    "bass": {
+     "file": "end-bass.ogg"
+    },
+    "drums": {
+     "file": "end-drums.ogg"
+    },
+    "orchestra": {
+     "file": "end-orchestra.ogg"
+    },
+    "theme": {
+     "file": "end-theme.ogg"
+    }
+   }
+  }
+ }
+}
