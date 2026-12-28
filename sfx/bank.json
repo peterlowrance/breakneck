@@ -5009,5 +5009,37 @@
    "balloon_pop_1.ogg",
    "balloon_pop_2.ogg"
   ]
+ },
+ "grand_note": {
+  "group": "piano",
+  "what": "one key of a grand piano: the first is F sharp 1, each next one three keys higher",
+  "loop": false,
+  "seconds": 4.125,
+  "files": [
+   "grand_note_1.ogg",
+   "grand_note_2.ogg",
+   "grand_note_3.ogg",
+   "grand_note_4.ogg",
+   "grand_note_5.ogg",
+   "grand_note_6.ogg",
+   "grand_note_7.ogg",
+   "grand_note_8.ogg",
+   "grand_note_9.ogg",
+   "grand_note_10.ogg",
+   "grand_note_11.ogg",
+   "grand_note_12.ogg",
+   "grand_note_13.ogg",
+   "grand_note_14.ogg",
+   "grand_note_15.ogg",
+   "grand_note_16.ogg",
+   "grand_note_17.ogg",
+   "grand_note_18.ogg",
+   "grand_note_19.ogg",
+   "grand_note_20.ogg",
+   "grand_note_21.ogg",
+   "grand_note_22.ogg",
+   "grand_note_23.ogg",
+   "grand_note_24.ogg"
+  ]
  }
 }
