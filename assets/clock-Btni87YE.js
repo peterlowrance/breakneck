@@ -4439,7 +4439,7 @@ varying vec3 vAt; varying vec3 vOwn; varying vec3 vHalf; varying vec3 vFace; var
   vWho = fract(sin(dot(floor(own[3].xz * 2.0 + 0.5), vec2(12.9898, 78.233))) * 43758.5453);
 }
 `,kh=`
-uniform vec4 bareAt[8], bareBy[8], shutterAt, shutterRows; flat varying vec4 vBare; flat varying float vFront; flat varying float vOwnHoles; flat varying vec4 vGrid;
+uniform vec4 bareAt[8], bareBy[8], shutterAt, shutterRows; flat varying vec4 vBare; flat varying float vFront; flat varying float vOwnHoles; flat varying vec4 vGrid; flat varying float vBrick;
 `,Ah=`
 #ifdef USE_INSTANCING
 vBare = vec4(0.0);
@@ -4448,6 +4448,9 @@ if (shutterAt.w > 0.0 && distance((modelMatrix * vec4(instanceMatrix[3].xyz, 1.0
 // interpolated half sizes used to change the window grid at grazing angles.
 vec2 side = vec2(objectNormal.z, -objectNormal.x);
 vGrid = vec4(abs(dot(vOwn.xz, side)), vHalf.y, max(vColor.r,max(vColor.g,vColor.b)), min(vColor.r,min(vColor.g,vColor.b)));
+// Brick or tower is settled here, once for the whole wall. A colour that is the same at every corner is not quite the same any more
+// in every pixel on every chip: off by a ten thousandth, each pixel would choose for itself which windows it has.
+vBrick = (vGrid.z - vGrid.w) / max(vGrid.z, 0.001) > 0.62 && vColor.r >= vGrid.z - 1e-5 ? 1.0 : 0.0;
 for (int i = 0; i < 8; i++) { vec3 q = abs((modelMatrix * vec4(instanceMatrix[3].xyz, 1.0)).xyz - bareAt[i].xyz); if (q.x + q.y + q.z < 0.6) vBare = vec4(bareBy[i].xyz, bareAt[i].w); }
 #endif
 `,jh=`
@@ -4561,7 +4564,7 @@ vec4 pieceOf(sampler2D sheet, vec2 p, vec2 dx, vec2 dy, vec2 size) { float k = m
 vec3 pigment(vec3 c) { float red = 1.0 - max(c.g, c.b) / max(c.r, 0.001); return mix(c, vec3(dot(c, vec3(0.35, 0.5, 0.15))), 0.36 * smoothstep(0.45, 0.8, red)); }
 
 vec3 albedo; vec4 land; vec3 glow; vec3 n; vec4 st; vec3 toEye; float shine;
-`,Bh=`flat varying vec4 vBare; flat varying float vFront; flat varying float vOwnHoles; flat varying vec4 vGrid;
+`,Bh=`flat varying vec4 vBare; flat varying float vFront; flat varying float vOwnHoles; flat varying vec4 vGrid; flat varying float vBrick;
 uniform sampler2D waresMap;
 ${Rp}
 /** Painted brick, 16 rows in 3.2 m. Every 16 rows it moves aside by some whole bricks, so nothing comes back in a pattern. */
@@ -4638,14 +4641,16 @@ void surface() {
       } else if (vFront >= 50.0) {
         bool notice = vFront >= 80.0 && vFront < 90.0, box = vFront >= 110.0;
         int tile = int(vFront) - (notice ? 56 : box ? 110 : 50);
-        vec2 p = vec2(uv.x,1.0-uv.y);
+        vec2 p = vec2(uv.x,1.0-uv.y), run = p;
         if (!notice && !box) {
           float shelves = max(1.0, floor(vHalf.x * 0.57 + 0.5));
-          p.x = fract(p.x*shelves + dot(toEye.xz,vec2(n.z,-n.x))*0.045);
+          run.x = p.x*shelves + dot(toEye.xz,vec2(n.z,-n.x))*0.045; p.x = fract(run.x);
         }
         if (box) tile += 30;
         vec2 loc = (vec2(float(tile % 6),float(tile / 6)) + p*0.986 + 0.007)/vec2(6.0,9.0);
-        vec4 item = texture2D(waresMap,loc);
+        // How fine it is comes from before it was cut into shelves: at each cut the chip would take the smallest copy of the whole sheet, a line that wanders through the window.
+        vec2 each = vec2(0.986)/vec2(6.0,9.0);
+        vec4 item = textureGrad(waresMap,loc,dFdx(run)*each,dFdy(run)*each);
         if (item.a < 0.35) discard;
         albedo = item.rgb;
         if (!notice && !box) {
@@ -4664,7 +4669,7 @@ void surface() {
     return;
   }
   float most = vGrid.z, least = vGrid.w;
-  bool brick = (most - least) / max(most, 0.001) > 0.62 && albedo.r >= most - 1e-5;
+  bool brick = vBrick > 0.5;
   float who = fract(vWho + most * 7.31 + least * 3.17);
   vec3 f = normalize(vOwnFace);
   // Boxes around their own middle have a constant half size on a face: then windows fit it. Other meshes get an endless grid.
